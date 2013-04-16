@@ -18,4 +18,5 @@ different CPU architectures and operating systems.
 
 ## Tutorials
 
-* [[Obtaining the Source Code]]
+1. [[Obtaining the Source Code]]
+2. [[Building]]
