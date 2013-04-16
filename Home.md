@@ -8,6 +8,11 @@ provides an operating-system and architecture independent platform
 abstraction layer, written in C++, enhancing portability among
 different CPU architectures and operating systems.
 
+## Tutorials
+
+1. [[Obtaining the Source Code]]
+2. [[Building]]
+
 ## Resources for Developers
 
 * [[Version Control System]]
@@ -15,8 +20,3 @@ different CPU architectures and operating systems.
 * [[Style Guide]]
 * [[Build Instructions]]
 * [[Eclipse Quick Start Guide]]
-
-## Tutorials
-
-1. [[Obtaining the Source Code]]
-2. [[Building]]
