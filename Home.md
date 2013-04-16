@@ -1,4 +1,4 @@
-# Introduction
+## Introduction
 
 DUNE: Unified Navigational Environment is a runtime environment for
 unmanned systems on-board software. It is used to write generic
