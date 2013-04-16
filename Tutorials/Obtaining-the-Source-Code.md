@@ -5,11 +5,11 @@
 1. Create a dedicated folder:
 
 ```
-$ mkdir $HOME/dune
+mkdir $HOME/dune
 ```
 
 2. Clone DUNE's repository from Github:
 
 ```
-$ git clone git://github.com/LSTS/dune.git $HOME/dune/dune
+git clone git://github.com/LSTS/dune.git $HOME/dune/dune
 ```
