@@ -8,4 +8,6 @@ provides an operating-system and architecture independent platform
 abstraction layer, written in C++, enhancing portability among
 different CPU architectures and operating systems.
 
-* [Developer's Guide](Developer's Guide)
+## Resources
+
+* [Version-Control-System]
