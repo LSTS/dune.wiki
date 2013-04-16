@@ -1,1 +1,1 @@
-Welcome to the dune wiki!
+* [Developer's Guide](DevelopersGuide)
