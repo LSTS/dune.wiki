@@ -2,6 +2,9 @@
 
 ## Unix Command Line
 
+It's good practice to create a dedicated folder for DUNE's source code
+and compiled binaries.
+
 1. Create a dedicated folder:
 
 ```sh
