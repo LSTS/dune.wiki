@@ -10,4 +10,4 @@ different CPU architectures and operating systems.
 
 ## Resources
 
-* [Version-Control-System]
+* [[Version Control System]]
