@@ -75,7 +75,7 @@ property.
 Always write conditional inclusion guards, and remember that the
 guard's macro name should be unique among all source files and reflect
 it's parent directory and namespace. The guard's macro name shall end
-with __HPP_INCLUDED_. Header guards do not count for the indentation of
+with \_HPP_INCLUDED_. Header guards do not count for the indentation of
 preprocessor statements. For example the contents of the header file
 src/DUNE/Hardware/DeviceDriver.hpp should have the following layout:
 
