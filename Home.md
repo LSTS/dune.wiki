@@ -19,5 +19,4 @@ different CPU architectures and operating systems.
 * [[Version Control System]]
 * [[Files and Directories]]
 * [[Style Guide]]
-* [[Build Instructions]]
 * [[Eclipse Quick Start Guide]]
