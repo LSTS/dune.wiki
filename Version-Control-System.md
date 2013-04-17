@@ -18,6 +18,6 @@ repository. A good Git book is available at http://git-scm.com/book
 
 * Never keep files checked out for long periods;
 
-* Document every commit meaningfully;
+* Document every commit meaningfully. If you just made some changes to the task in Sensors/Depth/, your commit message should be prefixed like so: "Sensors.Depth: ...". If you just made some changes to a vehicle's configuration: "LAUV Xtreme 2: ...". If the changes were made in the core (src/DUNE/) then no prefix is necessary.
 
 * Always update your working copy before starting work.
