@@ -3,6 +3,8 @@ This tutorial assumes you have read the previous tutorial
 
 1. Start CMake GUI to create a Visual Studio solution:
 
+![CMake Window](cmake-00.png)
+
 2. Click "Configure" and select "Visual Studio 10" as the project generator on the next dialog.
 
 
