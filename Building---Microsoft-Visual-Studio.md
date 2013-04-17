@@ -7,7 +7,6 @@ This tutorial assumes you have read the previous tutorial
 
 2. Click "Configure" and select "Visual Studio 10" as the project generator on the next dialog.
 
-
+![Generator Dialog](Tutorials/Images/cmake-01.png)
 
 3. Wait for the process to finish.
-
