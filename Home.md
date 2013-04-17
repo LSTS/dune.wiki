@@ -17,6 +17,6 @@ different CPU architectures and operating systems.
 ## Resources for Developers
 
 * [[Version Control System]]
-* [[Files and Directories]]
+* [[Naming Files and Directories]]
 * [[Style Guide]]
 * [[Eclipse Quick Start Guide]]
