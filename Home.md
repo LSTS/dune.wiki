@@ -10,8 +10,9 @@ different CPU architectures and operating systems.
 
 ## Tutorials
 
-1. [[Obtaining the Source Code]]
-2. [[Building]]
+1. [[Installing Prerequisites]]
+2. [[Obtaining the Source Code]]
+3. [[Building]]
 
 ## Resources for Developers
 
