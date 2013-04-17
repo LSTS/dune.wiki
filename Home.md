@@ -13,6 +13,7 @@ different CPU architectures and operating systems.
 1. [[Installing Prerequisites]]
 2. [[Obtaining the Source Code]]
 3. [[Building: Unix Command Line]]
+4. [[Building: Eclipse]]
 
 ## Resources for Developers
 
