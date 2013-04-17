@@ -14,6 +14,7 @@ different CPU architectures and operating systems.
 2. [[Obtaining the Source Code]]
 3. [[Building: Unix Command Line]]
 4. [[Building: Eclipse]]
+4. [[Building: Microsoft Visual Studio]]
 
 ## Resources for Developers
 
