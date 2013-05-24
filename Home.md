@@ -15,7 +15,7 @@ different CPU architectures and operating systems.
 3. [[Building: Unix Command Line]]
 4. [[Building: Eclipse]]
 5. [[Building: Microsoft Visual Studio]]
-6. [[Example: DUNE 'Hello world]]
+6. [[Example: DUNE "Hello world"|Example1]]
 
 
 ## Resources for Developers
