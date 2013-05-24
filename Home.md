@@ -14,7 +14,9 @@ different CPU architectures and operating systems.
 2. [[Obtaining the Source Code]]
 3. [[Building: Unix Command Line]]
 4. [[Building: Eclipse]]
-4. [[Building: Microsoft Visual Studio]]
+5. [[Building: Microsoft Visual Studio]]
+6. [[Examples: DUNE 'Hello world]]
+
 
 ## Resources for Developers
 
