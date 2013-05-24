@@ -1,14 +1,19 @@
-# Under Development 
-# Under Development 
+# 
+# Under Development (Do Not Use, Not Finished)
 This is a simple example on how to create tasks in DUNE.
 There are three parts in in this exercise:
-* Producer: will create a static variable "temperature" and set a value for it then it will be send to the BUS.
+* Producer: will create a static variable "temperature" and set a value for it then it will be send as an IMC message.
 * Consumer: will keep searching in the BUS for the variable "temperature" and print it on the screen.
-* ini file: where we set the instructions for DUNE.
+* ini file: where we set the instructions for DUNE, for testing our tasks.
  
-
-## Producer
-
+## Creating Tasks
+### Producer
+First, we start by creating the task by using
+```sh
+./dune-create-task -p ../dune/src -o 'Ricardo Martins' -t Workshop -n
+Producer
+```
+Then we open the file in a text editor and copy the following code
 ```sh
 #include <DUNE/DUNE.hpp>
 
@@ -70,8 +75,13 @@ namespace Workshop
 DUNE_TASK
 ```
 
-## Consumer
-
+### Consumer
+In the same way, we create the task by
+```sh
+./dune-create-task -p ../dune/src -o 'Ricardo Martins' -t Workshop -n
+Consumer
+```
+Again we copy the following code in a text editor
 ```sh
 #include <DUNE/DUNE.hpp>
 
@@ -139,9 +149,17 @@ namespace Workshop
 
 DUNE_TASK
 ```
-
-## ini
-
+### Compiling
+Because we changed the files, we have to rebuild the list of tasks before compiling
+```sh
+make rebuild_chache
+```
+Now, we can compile
+```sh
+make
+```
+## Testing
+Create the file ../dune/etc/development/workshop.ini which has the following lines
 ```sh
 [Include ../common/transports.ini]
 
@@ -157,4 +175,8 @@ Entity Label = Consumer
 Enabled = Always
 Entity Label = Logger
 Transports = Temperature
+```
+then run 
+```sh
+./dune –c development/workshop
 ```
