@@ -14,13 +14,9 @@ This will create TempProd task that produces temperature value. This value is di
     onMain(void)
     {
       IMC::Temperature msg;
-
 	msg.value = 20;
-
       while (!stopping())
-
       {
-
 	msg.value = msg.value + 1;	
 
         dispatch(msg);
