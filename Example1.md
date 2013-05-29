@@ -5,7 +5,7 @@ There are two parts in this exercise:
 * Create simple tasks to produce a variable (representing some sensor input), consume a variable (representing functions that use the sensor input), and binding these two (produce and consume) tasks for a meaningful interaction.
  
 We will use temperature value for producing and consuming tasks. 
-* Producer task: will create a static variable "temperature" and set a value for it then it will be send as an IMC message.
+* [Producer Task](https://github.com/LSTS/dune/wiki/producerTask): will create a static variable "temperature" and set a value for it then it will be send as an IMC message.
 * Consumer task: will keep searching in the BUS for the variable "temperature" and print it on the screen.
 * ini file: where we set the instructions for DUNE, for testing our tasks.
  
