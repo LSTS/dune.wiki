@@ -6,10 +6,28 @@ There are three parts in in this exercise:
 * ini file: where we set the instructions for DUNE, for testing our tasks.
  
 ## Creating Tasks
+Assume DH> = $home/dune
 ### Producer
-First, we start by creating the task by using
-```sh
-./dune-create-task -p ../dune/src -o 'Ricardo Martins' -t Workshop -n
+First, we start by creating the simple HelloWorld task. The general structure of creating a task is 
+
+` 
+DH> python programs/scripts/dune-create-task.py DH> AuthorName NameOfTheTask
+`
+
+
+where, executing the python script 'dune-create-task.py' located in the DH>programs/scripts will create a task with task name "NameOfTheTask" in the Dune home directory (DH>). The AuthorName is to identify the author who is creating the task. The task will be created in the source directory DH>src/
+
+For example, executing the following command  
+`
+DH> python programs/scripts/dune-create-task.py . DuneAuthor HelloWorld
+`
+
+will generate the output
+
+`
+Created DUNE task in './src/HelloWorld'
+`
+
 Producer
 ```
 Then we open the file in a text editor and copy the following code
