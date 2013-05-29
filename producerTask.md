@@ -7,7 +7,7 @@ First we will create a task using the [dune_create_task script](https://github.c
 
 This will create TempProd task that produces temperature value. This value is dispatched to the message bus. For this, open the DH>src/TempProd/Task.cpp  and paste the following code for the main loop
 
-``
+`
 
  //! Main loop.
 
@@ -24,4 +24,4 @@ This will create TempProd task that produces temperature value. This value is di
       }
     }
 
-``
+`
