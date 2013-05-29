@@ -20,7 +20,7 @@ This will create TempProd task that produces temperature value. This value is di
       }
     }
 
-The above 
+The above snippet will produce a temperature value and dispatch to the message bus. Now, we will use this message in the [consume task](https://github.com/LSTS/dune/wiki/ConsumerTask).
 
 
 
