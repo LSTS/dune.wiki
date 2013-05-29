@@ -9,6 +9,7 @@ First binding the value from the IMC message, for this include bind<IMC::Tempera
 
 `Task(const std::string& name, Tasks::Context& ctx):
 
+Task(const std::string& name, Tasks::Context& ctx):
         DUNE::Tasks::Task(name, ctx)
 
       {
