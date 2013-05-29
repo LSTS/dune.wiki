@@ -18,13 +18,9 @@ This will create TempProd task that produces temperature value. This value is di
       while (!stopping())
       {
 	msg.value = msg.value + 1;	
-
         dispatch(msg);
-
         Delay::wait(1.0);
-
       }
-
     }
 
 ``
