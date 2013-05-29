@@ -7,13 +7,9 @@ This will create TempConsm task. To use the temperature value produced by the [p
 
 First binding the value from the IMC message, for this include bind<IMC::Temperature>(this) in the constructor. 
 
-`
-
-
-
-          Task(const std::string& name, Tasks::Context& ctx):
+   Task(const std::string& name, Tasks::Context& ctx):
         
-       DUNE::Tasks::Task(name, ctx)
+   DUNE::Tasks::Task(name, ctx)
 
       {
 
@@ -21,11 +17,9 @@ First binding the value from the IMC message, for this include bind<IMC::Tempera
 
       }
 
-`
-
 Then create a consumer method before the main loop. The following is the consumer method
 
-void
+     void
       consume(const IMC::Temperature* msg)
       {
         inf("temperature is %f", msg->value);
