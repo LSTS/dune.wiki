@@ -20,4 +20,4 @@ will generate the output
 Created DUNE task in './src/HelloWorld'
 `
 
-Then, open the file _DH>/src/HelloWorld/Task.cpp_ in a text editor and you can see the task template.
+Then, open the file _DH>/src/HelloWorld/Task.cpp_ in a text editor and you can see the [task template](https://github.com/LSTS/dune/wiki/taskTemplate).
