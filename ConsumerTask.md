@@ -1,0 +1,1 @@
+In this task, we will consume the temperature value produced in the [producer task](https://github.com/LSTS/dune/wiki/producerTask).
