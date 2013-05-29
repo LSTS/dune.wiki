@@ -1,6 +1,5 @@
-%## Creating Tasks
 Assume DH> = $home/dune
-### Producer
+
 First, we start by creating the simple HelloWorld task. The general structure of creating a task is 
 
 ` 
