@@ -11,10 +11,8 @@ This will create TempProd task that produces temperature value. This value is di
  //! Main loop.
 
     void
-
     onMain(void)
     {
-
       IMC::Temperature msg;
 
 	msg.value = 20;
