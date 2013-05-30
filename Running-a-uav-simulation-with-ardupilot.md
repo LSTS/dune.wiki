@@ -85,7 +85,7 @@ Wait for the output from jsbsim to stabilize.
 
 Create a symbolic link in usr/local/bin:
 
-	$ sudo ln -s /home/jfortuna/jsbsim/src/JSBSim JSBSim
+	$ sudo ln -s /path/to/jsbsim/src/JSBSim JSBSim
 
 ### module fgFDM not found
 
