@@ -95,11 +95,13 @@ Your mavlink folder is not on the same location as your ardupilot folder. Either
 
 # ArduPilot Mission Planner
 
+Download the latest Mission Planner from: https://code.google.com/p/ardupilot-mega/downloads/ and unzip.
+
 To run APM Mission Planner under Linux you must have mono installed, then:
 
 	$ mono ArdupilotMegaPlanner10.exe
 
-Once it starts change the connection to TCP and press connect.
+Once it starts, change the connection to TCP and press connect.
 Input the correct IP and Port (as given by Arduplane).
 After it connects Arduplane should say that a client connected and offers another port for TCP connection (5762).
 
@@ -111,7 +113,7 @@ Change the ArduPilot to Auto on the main view.
 This should get the plane in the air.
 If you crash it, restart the JSBSim and Arduplane simulations.
 
-DUNE
+# DUNE
 
 To run the Ardupilot interface you can use the x8-00 configuration, just change the IP address accordingly (127.0.0.1 if you are running ArduPilot on the same machine) and the port to the one it was made available after Mission Planner connected.
 
