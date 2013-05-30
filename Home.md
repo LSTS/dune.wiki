@@ -16,6 +16,7 @@ different CPU architectures and operating systems.
 4. [[Building: Eclipse]]
 5. [[Building: Microsoft Visual Studio]]
 6. [[Example: DUNE "Hello world"|Example1]]
+7. [[Running a UAV simulation with ArduPilot]]
 
 
 ## Resources for Developers
