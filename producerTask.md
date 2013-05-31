@@ -25,11 +25,11 @@ The above snippet will produce a temperature value and dispatch to the message b
 ## Compiling the producer task
 In order to compile the producer task, go to the build folder where dune was build and execute make rebuild_cache command. 
 
-``
+````
 cd DH>/build
 DH>/build$ make rebuild_cache
 
-``
+````
 
 
 
