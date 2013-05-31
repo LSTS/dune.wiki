@@ -48,6 +48,11 @@ Entity Label = Logger
 Transports = Temperature
 
 ````
+Then run the command
 
+````
+DH>/build/$ ./dune -c ../etc/development/Tutorials/producer
+
+````
 
 
