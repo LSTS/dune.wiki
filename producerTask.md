@@ -39,7 +39,7 @@ After compiling we need to now test the task to check its working. For this, cre
 [Include ../common/transports.ini]
 
 [Tutorials.TempProd]
-Enabled = always
+Enabled = Always
 Entity Label = Producer
 
 [Transports.Logging]
@@ -48,6 +48,8 @@ Entity Label = Logger
 Transports = Temperature
 
 ````
+The first line "[Include ..]" includes the transports.ini file into the current file. [Tutorials.TempProd] directs the task towards the TempProd directory. Enabled = Always tells that the task is always enabled. Entity Label = Producer is informs that this task is a producer. For the entity label there is no need provide in the Task.cpp file, rather dune takes care of the entity label.
+
 Then run the command
 
 ````
