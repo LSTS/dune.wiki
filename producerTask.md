@@ -57,4 +57,11 @@ DH>/build/$ ./dune -c ../etc/development/Tutorials/producer
 
 ````
 
+Upon execution you can see the output as:
 
+````
+[2013/05/31 17:40:46] - MSG [Transports.Logging] >> starting
+[2013/05/31 17:40:46] - MSG [Tutorials.TempProd] >> starting
+[2013/05/31 17:40:46] - MSG [Transports.Logging] >> log started '20130531/174046_idle'
+````
+We can see that the task Tutorials.TempProd has started.
