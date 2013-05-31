@@ -30,6 +30,6 @@ cd DH>/build
 DH>/build$ make rebuild_cache
 DH>/build$ make
 ````
-This will build the producer task.
+This will compile and build the producer task.
 
 
