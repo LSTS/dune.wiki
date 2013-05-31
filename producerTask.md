@@ -23,13 +23,31 @@ This will create TempProd task that produces temperature value. This value is di
 The above snippet will produce a temperature value and dispatch to the message bus. Now, we will use this message in the [consume task](https://github.com/LSTS/dune/wiki/ConsumerTask).
 
 ## Compiling the producer task
-In order to compile the producer task, go to the build folder where dune was build and execute make rebuild_cache command. 
+In order to compile the producer task, go to the build folder where dune was built and execute make rebuild_cache command to include producer task into the task list. Then followed by make command to compile it as shown below. 
 
 ````
 cd DH>/build
 DH>/build$ make rebuild_cache
 DH>/build$ make
 ````
-This will compile and build the producer task.
+This will compile the producer task.
+
+## Testing the producer task
+After compiling we need to now test the task to check its working. For this, create .ini file in DH>/etc/development folder. In this folder include the contents as given below
+
+````
+[Include ../common/transports.ini]
+
+[ProducerTask]
+Enabled = always
+Entity Label = Producer
+
+[Transports.Logging]
+Enabled = Always
+Entity Label = Logger
+Transports = Temperature
+
+````
+
 
 
