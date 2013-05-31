@@ -28,8 +28,8 @@ In order to compile the producer task, go to the build folder where dune was bui
 ````
 cd DH>/build
 DH>/build$ make rebuild_cache
-
+DH>/build$ make
 ````
-
+This will build the producer task.
 
 
