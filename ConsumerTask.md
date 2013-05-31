@@ -62,9 +62,9 @@ DH>/build/$ ./dune -c ../etc/development/Tutorials/consumer
 Upon execution you can see the output as:
 
 ````
-[2013/05/31 17:40:46] - MSG [Transports.Logging] >> starting
-[2013/05/31 17:40:46] - MSG [Tutorials.TempProd] >> starting
-[2013/05/31 17:40:46] - MSG [Transports.Logging] >> log started '20130531/174046_idle'
+[2013/05/31 17:57:10] - MSG [Transports.Logging] >> starting
+[2013/05/31 17:57:10] - MSG [Tutorials.TempConsume] >> starting
+[2013/05/31 17:57:10] - MSG [Transports.Logging] >> log started '20130531/175710_idle'
 ````
 We can see that the tasks Tutorials.TempConsumer and Transports.Logging  have started.
 
