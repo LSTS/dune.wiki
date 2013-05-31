@@ -2,10 +2,10 @@ We will create a task that will produce temperature value.
 
 First we will create a task using the [dune_create_task script](https://github.com/LSTS/dune/wiki/How-to-create-tasks). Execute the following command
 
-``DH> python programs/scripts/dune-create-task.py . DuneAuthor TempProd``
+``DH> python programs/scripts/dune-create-task.py . DuneAuthor Tutorials/TempProd``
 
 
-This will create TempProd task that produces temperature value. This value is dispatched to the message bus. For this, open the DH>src/TempProd/Task.cpp  and paste the following code for the main loop
+This will create TempProd task that produces temperature value. This value is dispatched to the message bus. For this, open the DH>src/Tutorials/TempProd/Task.cpp  and paste the following code for the main loop
 
     void
     onMain(void)
@@ -33,12 +33,12 @@ DH>/build$ make
 This will compile the producer task.
 
 ## Testing the producer task
-After compiling we need to now test the task to check its working. For this, create .ini file in DH>/etc/development folder. In this folder include the contents as given below
+After compiling we need to now test the task to check its working. For this, create producer.ini file in DH>/etc/development folder. In this folder include the contents as given below
 
 ````
 [Include ../common/transports.ini]
 
-[ProducerTask]
+[Tutorials.TempProd]
 Enabled = always
 Entity Label = Producer
 
