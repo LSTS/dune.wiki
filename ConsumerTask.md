@@ -24,3 +24,47 @@ Then create a consumer method before the main loop. The following is the consume
       }
 
 
+## Compiling the consumer task
+In order to compile the consumer task, follow the instructions of the producer task.  
+
+````
+cd DH>/build
+DH>/build$ make rebuild_cache
+DH>/build$ make
+````
+This will compile the consumer task.
+
+## Testing the consumer task
+Create consumer.ini file in DH>/etc/development folder. In this folder include the contents as given below
+
+````
+[Include ../common/transports.ini]
+
+[Tutorials.TempConsume]
+Enabled = Always
+Entity Label = Consumer
+
+[Transports.Logging]
+Enabled = Always
+Entity Label = Logger
+Transports = Temperature
+
+````
+The first line "[Include ..]" includes the transports.ini file into the current file. [Tutorials.TempConsume] directs the task towards the TempConsume directory. Enabled = Always tells that the task is always enabled. Entity Label = Consumer informs that this task is a consumer. For the entity label there is no need provide in the Task.cpp file, rather dune takes care of the entity label.
+
+Then run the command
+
+````
+DH>/build/$ ./dune -c ../etc/development/Tutorials/consumer
+
+````
+
+Upon execution you can see the output as:
+
+````
+[2013/05/31 17:40:46] - MSG [Transports.Logging] >> starting
+[2013/05/31 17:40:46] - MSG [Tutorials.TempProd] >> starting
+[2013/05/31 17:40:46] - MSG [Transports.Logging] >> log started '20130531/174046_idle'
+````
+We can see that the tasks Tutorials.TempConsumer and Transports.Logging  have started.
+
