@@ -22,5 +22,14 @@ This will create TempProd task that produces temperature value. This value is di
 
 The above snippet will produce a temperature value and dispatch to the message bus. Now, we will use this message in the [consume task](https://github.com/LSTS/dune/wiki/ConsumerTask).
 
+## Compiling the producer task
+In order to compile the producer task, go to the build folder where dune was build and execute make rebuild_cache command. 
+
+`
+cd DH>/build
+DH>/build$ make rebuild_cache
+
+`
+
 
 
