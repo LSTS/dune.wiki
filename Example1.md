@@ -12,36 +12,3 @@ We will use temperature value for producing and consuming tasks.
 
 
 
-
-```
-### Compiling
-Because we changed the files, we have to rebuild the list of tasks before compiling
-```sh
-make rebuild_chache
-```
-Now, we can compile
-```sh
-make
-```
-## Testing
-Create the file ../dune/etc/development/workshop.ini which has the following lines
-```sh
-[Include ../common/transports.ini]
-
-[Workshop.Producer]
-Enabled = Always
-Entity Label = Producer
-
-[Workshop.Consumer]
-Enabled = Always
-Entity Label = Consumer
-
-[Transports.Logging]
-Enabled = Always
-Entity Label = Logger
-Transports = Temperature
-```
-then run 
-```sh
-./dune –c development/workshop
-```
