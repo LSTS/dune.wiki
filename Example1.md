@@ -7,7 +7,7 @@ There are two parts in this exercise:
 We will use temperature value for producing and consuming tasks. 
 * [Producer Task](https://github.com/LSTS/dune/wiki/producerTask): will create a static variable "temperature" and set a value for it then it will be send as an IMC message.
 * [Consumer Task](https://github.com/LSTS/dune/wiki/ConsumerTask): will keep searching in the BUS for the variable "temperature" and print it on the screen.
-* Producer and Consumer Task interaction: Here, the consumer will consumer the temperature variable from the producer task to display the temperature value. Later we will do advanced task interactions.
+* [Producer and Consumer Task interaction](https://github.com/LSTS/dune/wiki/Producer-and-Consumer-Task-Interaction): Here, the consumer will consumer the temperature variable from the producer task to display the temperature value. Later we will do advanced task interactions.
  
 
 
