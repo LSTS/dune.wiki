@@ -45,4 +45,11 @@ Announce Service = true  -> To discover producer node, it should announce and he
 Local Port = 6970        -> where the producer is announcing the message
 Static Destinations = 127.0.0.1:6969
 ````
+after modifying, you should execute make in the build folder. Then execute the producer.ini file using the command given in the [producer task](https://github.com/LSTS/dune/wiki/producerTask). You can see that the Transports.UDP tasks is executed and the kind of messages shown on the screen are
+````
+[2013/06/04 16:25:33] - MSG [Transports.UDP] >> starting
+[2013/06/04 16:25:33] - MSG [Transports.UDP] >> listening on port 6970
+````
+
+
 
