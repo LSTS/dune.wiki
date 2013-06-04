@@ -2,7 +2,7 @@ We will now show how to bind [Producer Task](https://github.com/LSTS/dune/wiki/p
 
 For producer and consumer tasks to interact, each must know the existence of the other task. For this, we will edit the individual .ini files.
 
-# Modifying the producer.ini file as
+**Modifying the producer.ini file as**
 ````
 [Include ../../common/transports.ini]
 
@@ -29,5 +29,20 @@ Announce Service = true
 Local Port = 6970
 Static Destinations = 127.0.0.1:6969
 ````
+where 
+````
+[General] -> some general characteristics of the task
+Vehicle     = producer -> The name of the node in the network
 
+[IMC Addresses] -> for including the address of the node
+producer    = 0x0201  -> The address of the node in the IMC address. The address must be hard coded.
+
+[Transports.UDP] -> The task is producing and dumping into the message bus, for other tasks to know where should they listen
+Enabled = Always 
+Entity Label = UDP
+Transports = Temperature -> Describes the type of entity it transports
+Announce Service = true  -> To discover producer node, it should announce and hence it is true
+Local Port = 6970        -> where the producer is announcing the message
+Static Destinations = 127.0.0.1:6969
+````
 
