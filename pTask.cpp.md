@@ -1,4 +1,4 @@
-````c++
+```c++
 #include <DUNE/DUNE.hpp>
 
 namespace Tutorials
@@ -80,4 +80,4 @@ namespace Tutorials
 
 DUNE_TASK
 
-````c++
+```
