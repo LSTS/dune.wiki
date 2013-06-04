@@ -80,4 +80,15 @@ Announce Service = true
 Local Port = 6969
 Static Destinations = 127.0.0.1:6970
 ````
-The description of the consumer task is the same as that of the producer task.
+The description of the consumer task is the same as that of the producer task. After modifying the consumer.ini time, run the file using the command as given in the [consumer task](https://github.com/LSTS/dune/wiki/producerTask). When you execute you can see message like
+````
+[2013/06/04 16:36:46] - MSG [Transports.UDP] >> starting
+[2013/06/04 16:36:46] - MSG [Transports.UDP] >> listening on port 6969
+[2013/06/04 16:36:55] - MSG [Transports.Discovery] >> new node within range 'producer' / 513 / 127.0.0.1
+````
+In the producer console assuming that the producer task is still running, you will see
+````
+[2013/06/04 16:36:46] - MSG [Transports.Discovery] >> new node within range 'consumer' / 65535 / 127.0.0.1
+
+
+````
