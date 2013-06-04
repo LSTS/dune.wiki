@@ -90,5 +90,5 @@ In the producer console assuming that the producer task is still running, you wi
 ````
 [2013/06/04 16:36:46] - MSG [Transports.Discovery] >> new node within range 'consumer' / 65535 / 127.0.0.1
 ````
-This shows that the tasks are able to discover each other. Now the consumer task will discover the producer task and prints the value. For this, we need to edit the Task.cpp files in the producer and consumer directories and include announce methods. The producer Task.cpp is given here and that of consumer is given here.
+This shows that the tasks are able to discover each other. Now the consumer task will discover the producer task and prints the value. For this, we need to edit the Task.cpp files in the producer and consumer directories and include announce methods. The producer Task.cpp is given [here](https://github.com/LSTS/dune/wiki/pTask.cpp) and that of consumer is given [here](https://github.com/LSTS/dune/wiki/cTask.cpp).
  
