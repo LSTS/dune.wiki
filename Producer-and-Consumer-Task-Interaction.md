@@ -42,14 +42,42 @@ Enabled = Always
 Entity Label = UDP
 Transports = Temperature -> Describes the type of entity it transports
 Announce Service = true  -> To discover producer node, it should announce and hence it is true
-Local Port = 6970        -> where the producer is announcing the message
-Static Destinations = 127.0.0.1:6969
+Local Port = 6970        -> where the producer is listening 
+Static Destinations = 127.0.0.1:6969 -> This is the IP address of the host and the port to which the task produces the message.
 ````
 after modifying, you should execute make in the build folder. Then execute the producer.ini file using the command given in the [producer task](https://github.com/LSTS/dune/wiki/producerTask). You can see that the Transports.UDP tasks is executed and the kind of messages shown on the screen are
 ````
 [2013/06/04 16:25:33] - MSG [Transports.UDP] >> starting
 [2013/06/04 16:25:33] - MSG [Transports.UDP] >> listening on port 6970
 ````
+After modifying the producer task, we will now modify the consumer task .ini file to discover the producer task. 
 
+**Modifying the consumer task**
+Edit the consumer.ini file as
+````
+[Include ../../common/transports.ini]
 
+[General]
+Vehicle                                 = consumer
 
+[IMC Addresses]
+consumer                                = 0x0202
+
+[Tutorials.TempConsume]
+Enabled = Always
+Entity Label = Consumer
+
+[Transports.Logging]
+Enabled = Always
+Entity Label = Logger
+Transports = Temperature
+
+[Transports.UDP]
+Enabled = Always
+Entity Label = UDP
+Transports = Temperature
+Announce Service = true
+Local Port = 6969
+Static Destinations = 127.0.0.1:6970
+````
+The description of the consumer task is the same as that of the producer task.
