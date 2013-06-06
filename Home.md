@@ -17,6 +17,7 @@ different CPU architectures and operating systems.
 5. [[Building: Microsoft Visual Studio]]
 6. [[Example: DUNE "Hello world"|Example1]]
 7. [[Running a UAV simulation with ArduPilot]]
+8. [[Checking system for external library]]
 
 
 ## Resources for Developers
