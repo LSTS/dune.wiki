@@ -21,5 +21,22 @@ struct Task: public DUNE::Tasks::Task
 	bind<IMC::SetLedBrightness>(this);
       }
 ```
-
-4. 
+In the Task constructor the m_out is initialised with NULL.
+4. Include a destructor as
+```c++
+~Task(void)
+      {
+        onResourceRelease();
+      }
+```
+5. Using a GPIO is a resource and we need to acquire the resource before using it. So we will use the onResourceAcquisition method to define the m_out GPIO as
+```c++
+ void
+      onResourceAcquisition(void)
+      {
+	m_out = new GPIO(53);
+	m_out->setDirection(GPIO::GPIO_DIR_OUTPUT);
+	m_out->setValue(0);
+      }
+```
+The new GPIO(53) will open the GPIO pin 53 and set to direction as output direction with value 1. The LED will take a boolean value. Therefore, we set the value as 0 which represents the off-state of the LED. When the value is 1, then the LED is on.
