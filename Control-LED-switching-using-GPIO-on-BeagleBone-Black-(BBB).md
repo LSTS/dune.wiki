@@ -40,3 +40,28 @@ In the Task constructor the m_out is initialised with NULL.
       }
 ```
 The new GPIO(53) will open the GPIO pin 53 and set to direction as output direction with value 1. The LED will take a boolean value. Therefore, we set the value as 0 which represents the off-state of the LED. When the value is 1, then the LED is on.
+6. Then we will clear the contents on m_out after using the resource. Thus the onResourceRelease method is used as
+```c++
+  //! Release resources.
+      void
+      onResourceRelease(void)
+      {
+	Memory::clear(m_out);
+      }
+```
+The Memory class is a dune utility which is used to clear the pointer (m_out in this example). 
+7. We have now written all the necessary code to acquire the GPIO and release it upon exit. Now, we will manipulate in the main loop to set the value as 1 (turn on), wait for 1 second and then set the value to 0 (turn off). The code is given below.
+```c++
+ void
+      onMain(void)
+      {
+        while (!stopping())
+        {
+           m_out->setValue(1);
+           Delay::wait(1.0)
+           m_out->setValue(0);
+           Delay::wait(1.0)
+        }
+      }
+
+``` 
