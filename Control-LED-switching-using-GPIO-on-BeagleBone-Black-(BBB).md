@@ -72,4 +72,5 @@ The Memory class is a dune utility which is used to clear the pointer (m_out in 
 [Tutorials.GpioEx]
 Enabled = Always
 Entity Label = Gpio
+
 ```
