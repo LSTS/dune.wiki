@@ -1,2 +1,4 @@
-## LED pin configuration on BBB 
-The LEDs on the BBB are on GPIOs 53,54,55,56 pin numbers. To access the GPIO pins, we will use the GPIO class in Dune. The definition of the GPIOs can be looked in DH>src/DUNE/Hardware/Dune.hpp.
+The LEDs on the BBB are on GPIOs 53,54,55,56 pin numbers. To access the GPIO pins, we will use the GPIO class in Dune. The definition of the GPIOs can be looked in DH>src/DUNE/Hardware/Dune.hpp. We will use the following steps to control LEDs.
+
+1. Create a new task, say GpioLed. How to create task is describe in [Example 1](https://github.com/LSTS/dune/wiki/Example1).
+2. 
