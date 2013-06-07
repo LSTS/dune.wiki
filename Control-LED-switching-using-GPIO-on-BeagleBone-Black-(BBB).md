@@ -5,4 +5,11 @@ The LEDs on the BBB are on GPIOs 53,54,55,56 pin numbers. To access the GPIO pin
 ```c++ 
 #include <DUNE/Hardware/GPIO.hpp>
 ```
-3.
+
+3. The GPIOs have two entities - (1) the direction, either input or output and (2) the value. We will first declare an entity of GPIO class in side the TASK struct as
+```c++
+struct Task: public DUNE::Tasks::Task
+    {
+      GPIO* m_out;
+
+```
