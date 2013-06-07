@@ -65,3 +65,11 @@ The Memory class is a dune utility which is used to clear the pointer (m_out in 
       }
 
 ``` 
+8. The Task is now ready and you can compile it. To run this task we will not create a configuration file gpoiex.ini as
+```c++
+[Include ../../common/transports.ini]
+
+[Tutorials.GpioEx]
+Enabled = Always
+Entity Label = Gpio
+```
