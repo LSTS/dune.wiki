@@ -11,5 +11,15 @@ The LEDs on the BBB are on GPIOs 53,54,55,56 pin numbers. To access the GPIO pin
 struct Task: public DUNE::Tasks::Task
     {
       GPIO* m_out;
-
+      //! Constructor.
+      //! @param[in] name task name.
+      //! @param[in] ctx context.
+      Task(const std::string& name, Tasks::Context& ctx):
+        DUNE::Tasks::Task(name, ctx),
+	m_out(NULL)
+      {
+	bind<IMC::SetLedBrightness>(this);
+      }
 ```
+
+4. 
