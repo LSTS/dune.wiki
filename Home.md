@@ -15,9 +15,10 @@ different CPU architectures and operating systems.
 3. [[Building: Unix Command Line]]
 4. [[Building: Eclipse]]
 5. [[Building: Microsoft Visual Studio]]
-6. [[Example: DUNE "Hello world"|Example1]]
-7. [[Running a UAV simulation with ArduPilot]]
-8. [[Checking system for external library]]
+6. [[Example: DUNE "How to create tasks"|Example1]]
+7. [[Example: Control LEDs with GPIO on BBB|Example2]]
+8. [[Running a UAV simulation with ArduPilot]]
+9. [[Checking system for external library]]
 
 
 ## Resources for Developers
