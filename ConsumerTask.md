@@ -3,9 +3,9 @@ In this task, we will consume the temperature value produced in the [producer ta
 ``DH> python programs/scripts/dune-create-task.py . DuneAuthor Tutorials/TempConsume``
 
 
-This will create TempConsume task. To use the temperature value produced by the [producer task](https://github.com/LSTS/dune/wiki/producerTask) we need for first bind the message from IMC and write a consume method.
+This will create TempConsume task. To use the temperature value produced by the [producer task](https://github.com/LSTS/dune/wiki/producerTask) we need first to bind the message from IMC and write a consume method.
 
-First binding the value from the IMC message, for this include bind <IMC::Temperature>(this) in the constructor. 
+First binding the value from the IMC message, for this include `bind<IMC::Temperature>(this);` in the constructor. 
 
 ```c++
 Task(const std::string& name, Tasks::Context& ctx):
@@ -28,9 +28,9 @@ Then create a consumer method before the main loop. The following is the consume
 In order to compile the consumer task, follow the instructions of the producer task.  
 
 ````
-cd DH>/build
-DH>/build$ make rebuild_cache
-DH>/build$ make
+cd DBuild>
+DBuild>$ make rebuild_cache
+DBuild>$ make
 ````
 This will compile the consumer task.
 
@@ -50,12 +50,12 @@ Entity Label = Logger
 Transports = Temperature
 
 ````
-The first line "[Include ..]" includes the transports.ini file into the current file. [Tutorials.TempConsume] directs the task towards the TempConsume directory. Enabled = Always tells that the task is always enabled. Entity Label = Consumer informs that this task is a consumer. For the entity label there is no need provide in the Task.cpp file, rather dune takes care of the entity label.
+The first line `[Include ..]` includes the transports.ini file into the current file. `[Tutorials.TempConsume]` directs the task towards the _TempConsume_ directory. `Enabled = Always` tells that the task is always enabled. Entity Label = Consumer informs that this task is a consumer. For the entity label there is no need provide in the Task.cpp file, rather dune takes care of the entity label.
 
 Then run the command
 
 ````
-DH>/build/$ ./dune -c ../etc/development/Tutorials/consumer
+DBuild>$ ./dune -c ../etc/development/Tutorials/consumer
 
 ````
 
@@ -66,5 +66,5 @@ Upon execution you can see the output as:
 [2013/05/31 17:57:10] - MSG [Tutorials.TempConsume] >> starting
 [2013/05/31 17:57:10] - MSG [Transports.Logging] >> log started '20130531/175710_idle'
 ````
-We can see that the tasks Tutorials.TempConsumer and Transports.Logging  have started.
+We can see that the tasks _Tutorials.TempConsumer_ and _Transports.Logging_ have started.
 
