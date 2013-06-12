@@ -5,13 +5,13 @@ First we will create a task using the [dune_create_task script](https://github.c
 ``DH> python programs/scripts/dune-create-task.py . DuneAuthor Tutorials/TempProd``
 
 
-This will create TempProd task that produces temperature value. This value is dispatched to the message bus. For this, open the DH>src/Tutorials/TempProd/Task.cpp  and paste the following code for the main loop
+This will create TempProd task that produces temperature value. This value is dispatched to the message bus. For this, open the DH>src/Tutorials/TempProd/Task.cpp and write the following code in the main loop
 
     void
     onMain(void)
     {
       IMC::Temperature msg; // use temperature message from IMC 
-	msg.value = 20;     // Initialize the temperature value.
+	  msg.value = 20;     // Initialize the temperature value.
       while (!stopping())
       {
 	msg.value = msg.value + 1;    // increment the value just to see the output	
@@ -26,9 +26,9 @@ The above snippet will produce a temperature value and dispatch to the message b
 In order to compile the producer task, go to the build folder where dune was built and execute make rebuild_cache command to include producer task into the task list. Then followed by make command to compile it as shown below. 
 
 ````
-cd DH>/build
-DH>/build$ make rebuild_cache
-DH>/build$ make
+cd DBuild>
+DBuild>$ make rebuild_cache
+DBuild>$ make
 ````
 This will compile the producer task.
 
@@ -48,12 +48,13 @@ Entity Label = Logger
 Transports = Temperature
 
 ````
-The first line "[Include ..]" includes the transports.ini file into the current file. [Tutorials.TempProd] directs the task towards the TempProd directory. Enabled = Always tells that the task is always enabled. Entity Label = Producer is informs that this task is a producer. For the entity label there is no need provide in the Task.cpp file, rather dune takes care of the entity label.
+The first line "[Include ..]" includes the transports.ini file into the current file. [Tutorials.TempProd] directs the task towards the _TempProd_ directory to start an instance of that task. Enabled = Always tells that the task is always enabled, i.e., tells DUNE to use that task. Entity Label = Producer is informs that this particular instance of the task _TempProd_ is named _Producer_. For the entity label there is no need provide handling code inside the Task.cpp file. Rather dune takes care of the entity label.
+The entity label is important for debugging, to get meaningful logs, and in the case where we want to have two instances of the task running simultaneously.
 
 Then run the command
 
 ````
-DH>/build/$ ./dune -c ../etc/development/Tutorials/producer
+DBuild>$ ./dune -c ../etc/development/Tutorials/producer
 
 ````
 
