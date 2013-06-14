@@ -1,5 +1,4 @@
-## Under Development (Do Not Use, Not Finished)
-This is a simple example on how to create tasks in DUNE.
+This is a simple example on how to create and use tasks in DUNE (with IMC messages).
 
 First assume:
 * DH> = $home/dune (DUNE repository directory tree)
