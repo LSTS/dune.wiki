@@ -2,6 +2,7 @@ Open a new Terminal Window.
 We will now show how to bind [Producer Task](https://github.com/LSTS/dune/wiki/producerTask) and [Consumer Task](https://github.com/LSTS/dune/wiki/consumerTask),  where the consumer task will take the temperature value and display it on the screen.
 
 For producer and consumer tasks to interact, each must know the existence of the other task. For this, we will concatenate the producer and consumer ini files to create a new file prodcon.ini that has the following content.
+Create consumer.ini file in DH>/etc/development folder. In this folder include the contents as given below
 
 **Modifying the prodcon.ini file as**
 ````
