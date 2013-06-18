@@ -27,3 +27,6 @@ When we execute the prodcon.ini in the build directory, then the output can be s
 [2013/06/04 17:02:18] - MSG [Tutorials.TempConsume] >> temperature is 21.000000
 [2013/06/04 17:02:19] - MSG [Tutorials.TempConsume] >> temperature is 22.000000
 ````
+
+[Example1 main page] (https://github.com/LSTS/dune/wiki/Example1)  
+[DUNE Wiki] (https://github.com/LSTS/dune/wiki)
