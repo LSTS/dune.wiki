@@ -11,7 +11,7 @@ where, executing the python script 'dune-create-task.py' located in the DH>progr
 
 For example, executing the following command  
 `
-DH> python programs/scripts/dune-create-task.py . DuneAuthor HelloWorld
+DH> python programs/scripts/dune-create-task.py DH> DuneAuthor HelloWorld
 `
 
 will generate the output
