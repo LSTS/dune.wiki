@@ -55,7 +55,7 @@ The first line `[Include ..]` includes the transports.ini file into the current 
 Then run the command
 
 ````
-DBuild>$ ./dune -c ../etc/development/Tutorials/consumer
+DBuild>$ ./dune -c ../etc/development/consumer
 
 ````
 
