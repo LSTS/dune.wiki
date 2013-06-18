@@ -68,6 +68,5 @@ Upon execution you can see the output as:
 ````
 We can see that the tasks _Tutorials.TempCons_ and _Transports.Logging_ have started.
 
-[Example1] (https://github.com/LSTS/dune/wiki/Example1)
-
+[Example1] (https://github.com/LSTS/dune/wiki/Example1)  
 [Producer and Consumer Task interaction] (https://github.com/LSTS/dune/wiki/Producer-and-Consumer-Task-Interaction)
