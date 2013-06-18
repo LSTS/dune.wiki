@@ -78,3 +78,6 @@ Alternatively, the output might look like:
 We can see that the task Tutorials.TempProd has started.
 
 Now you can open a new terminal window and continue with the next set of commands for Consumer (next tutorial)
+
+[Example1 main page] (https://github.com/LSTS/dune/wiki/Example1)  
+[Next Section: Consumer Task] (https://github.com/LSTS/dune/wiki/ConsumerTask)
