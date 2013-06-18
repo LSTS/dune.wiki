@@ -74,4 +74,3 @@ Alternatively, the output might look like:
 
 ````
 We can see that the task Tutorials.TempProd has started.
-Warning: Selecting the tasks above and then pressing Ctrl + C will stop all the tasks. Don't do this.
