@@ -3,7 +3,7 @@ In this task, we will consume the temperature value produced in the [producer ta
 ``DH> python programs/scripts/dune-create-task.py . DuneAuthor Tutorials/TempConsume``
 
 
-This will create TempConsume task. To use the temperature value produced by the [producer task](https://github.com/LSTS/dune/wiki/producerTask) we need first to bind the message from IMC and write a consume method.
+This will create TempConsume task. Go to the TempConsume directory and open the Task.cpp using a text editor so that you can make changes to it. To use the temperature value produced by the [producer task](https://github.com/LSTS/dune/wiki/producerTask) we need first to bind the message from IMC and write a consume method.
 
 First binding the value from the IMC message, for this include `bind<IMC::Temperature>(this);` in the constructor. 
 
