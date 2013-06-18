@@ -28,3 +28,6 @@ Let us create a task to track a beacon as a maneuver, i.e., as a task in the _Ma
 `
 DH> python programs/scripts/dune-create-task.py DH> "John Doe" Maneuver/BeaconTrack
 `
+
+[Example1 main page] (https://github.com/LSTS/dune/wiki/Example1)  
+[Next section: ProducerTask] (https://github.com/LSTS/dune/wiki/ProducerTask)
