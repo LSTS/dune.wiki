@@ -26,5 +26,5 @@ Usually we create a task in a specific context, as _Maneuver_, _Control_, or _Si
 Let us create a task to track a beacon as a maneuver, i.e., as a task in the _Maneuver_ context:
 
 `
-DH> python programs/scripts/dune-create-task.py ."John Doe" Maneuver/BeaconTrack
+DH> python programs/scripts/dune-create-task.py DH> "John Doe" Maneuver/BeaconTrack
 `
