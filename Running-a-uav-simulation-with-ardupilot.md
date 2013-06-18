@@ -14,7 +14,7 @@ and configure compilation:
 
 	$ make configure
 
-then you can compile (requires awk: apt-get install gawk):
+then you can compile (requires awk: apt-get install gawk): if that does not work try sudo apt-get install gawk
 
 	$ make sitl
 
@@ -22,7 +22,7 @@ This will create a directory ArduPlane.build in:
 
 	$ /tmp/
 
-Copy that directory to a location of your choice.
+Copy that directory to a location of your choice, using the following command.
 Now, to run the simulated ArduPilot, enter the directory and:
 
 	$ ./ArduPlane.elf
