@@ -76,3 +76,5 @@ Alternatively, the output might look like:
 
 ````
 We can see that the task Tutorials.TempProd has started.
+
+Now you can open a new terminal window and continue with the next set of commands for Comsumer (next tutorial)
