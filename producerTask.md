@@ -64,6 +64,14 @@ Upon execution you can see the output as:
 [2013/05/31 17:40:46] - MSG [Transports.Logging] >> starting
 [2013/05/31 17:40:46] - MSG [Tutorials.TempProd] >> starting
 [2013/05/31 17:40:46] - MSG [Transports.Logging] >> log started '20130531/174046_idle'
+
+Alternatively, the output might look like:
+[2013/06/18 06:25:34] - MSG [Transports.Cache] >> starting
+[2013/06/18 06:25:34] - MSG [Transports.HTTP] >> starting
+[2013/06/18 06:25:35] - MSG [Transports.HTTP] >> creating server on port 8080
+[2013/06/18 06:25:35] - MSG [Transports.LogBook] >> starting
+[2013/06/18 06:25:35] - MSG [Tutorials.TempProd] >> starting
+
 ````
 We can see that the task Tutorials.TempProd has started.
 Warning: Selecting the tasks above and then pressing Ctrl + C will stop all the tasks. Don't do this.
