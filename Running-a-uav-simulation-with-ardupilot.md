@@ -22,7 +22,7 @@ This will create a directory ArduPlane.build in:
 
 	$ /tmp/
 
-Copy that directory to a location of your choice, using the following command.
+Copy that directory to a location of your choice.
 Now, to run the simulated ArduPilot, enter the directory and:
 
 	$ ./ArduPlane.elf
