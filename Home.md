@@ -16,7 +16,7 @@ different CPU architectures and operating systems.
 4. [[Building: Eclipse]]
 5. [[Building: Microsoft Visual Studio]]
 6. [[Example: DUNE "How to create tasks"|Example1]]
-7. [[Example: Control LEDs with GPIO on BBB|Example2]]
+7. [[Example: Control LEDs with GPIO on BBB|Control-LED-switching-using-GPIO-on-BeagleBone-Black-(BBB)]]
 8. [[Running a UAV simulation with ArduPilot]]
 9. [[Checking system for external library]]
 
