@@ -50,7 +50,7 @@ Entity Label = Logger
 Transports = Temperature
 
 ````
-The first line `[Include ..]` includes the transports.ini file into the current file. `[Tutorials.TempCons]` directs the task towards the _TempCons_ directory. `Enabled = Always` tells that the task is always enabled. Entity Label = Consumer informs that this task is a consumer. For the entity label there is no need provide in the Task.cpp file, rather dune takes care of the entity label.
+The first line `[Include ..]` includes the transports.ini file into the current file. `[Tutorials.TempCons]` directs the task towards the _TempCons_ directory. `Enabled = Always` tells that the task is always enabled. `Entity Label = Consumer` informs that this task is a consumer. For the entity label there is no need provide in the Task.cpp file, rather dune takes care of the entity label.
 
 Then run the command
 
