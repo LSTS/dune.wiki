@@ -10,7 +10,7 @@ Create consumer.ini file in DH>/etc/development folder. In this folder include t
 Enabled = Always
 Entity Label = Producer
 
-[Tutorials.TempConsume]
+[Tutorials.TempCons]
 Enabled = Always
 Entity Label = Consumer
 
@@ -21,11 +21,11 @@ Transports = Temperature
 ````
 When we execute the prodcon.ini in the build directory, then the output can be seen as
 ````
-[2013/06/04 17:02:18] - MSG [Tutorials.TempConsume] >> starting
+[2013/06/04 17:02:18] - MSG [Tutorials.TempCons] >> starting
 [2013/06/04 17:02:18] - MSG [Transports.Logging] >> log started '20130604/170218_idle'
 [2013/06/04 17:02:18] - MSG [Tutorials.TempProd] >> starting
-[2013/06/04 17:02:18] - MSG [Tutorials.TempConsume] >> temperature is 21.000000
-[2013/06/04 17:02:19] - MSG [Tutorials.TempConsume] >> temperature is 22.000000
+[2013/06/04 17:02:18] - MSG [Tutorials.TempCons] >> temperature is 21.000000
+[2013/06/04 17:02:19] - MSG [Tutorials.TempCons] >> temperature is 22.000000
 ````
 
 [Example1 main page] (https://github.com/LSTS/dune/wiki/Example1)  
