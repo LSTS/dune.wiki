@@ -17,8 +17,12 @@ different CPU architectures and operating systems.
 5. [[Building: Microsoft Visual Studio]]
 6. [[Example: DUNE "How to create tasks"|Example1]]
 7. [[Example: Control LEDs with GPIO on BBB|Control-LED-switching-using-GPIO-on-BeagleBone-Black-(BBB)]]
-8. [[Running a UAV simulation with ArduPilot]]
-9. [[Checking system for external library]]
+8. [[Example: Motor control GPIO on BBB|Motor control with GPIO on BBB]]
+9. [[Example: Using Serial Port with BBB| Using Serial Port with BBB]]
+10. [[Example: Using PWM with BBB| Using PWM with BBB]]
+11. [[Example: Using I2C with BBB| Using I2C with BBB]]
+12. [[Running a UAV simulation with ArduPilot]]
+13. [[Checking system for external library]]
 
 
 ## Resources for Developers
