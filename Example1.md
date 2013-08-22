@@ -2,7 +2,8 @@
 This is a simple example on how to create and use tasks in DUNE (with IMC messages).
 
 First assume:
-* DH> = $home/dune (DUNE repository directory tree)
+* Dune home directory as $home/dune 
+* We will use the shortcut "DH>" for Dune home directory 
 * DBuild> = $home/dune_build (DUNE compilation directory. Try to avoid having the compilation directory inside the repository directory tree)
 
 There are two parts in this exercise:
