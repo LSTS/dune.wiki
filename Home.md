@@ -16,7 +16,7 @@ different CPU architectures and operating systems.
 4. [[Building: Eclipse]]
 5. [[Building: Microsoft Visual Studio]]
 6. [[Example: DUNE "How to create tasks"|Example1]]
-7. [[Example: DUNE "Advanced task interactions"|Example2]]
+7. [[Example: DUNE "Advanced task interactions (under development)"|Example2]]
 8. [[Example: Control LEDs with GPIO on BBB|Control-LED-switching-using-GPIO-on-BeagleBone-Black-(BBB)]]
 9. [[Example: Motor control GPIO on BBB|Motor control with GPIO on BBB]]
 10. [[Example: Using Serial Port with BBB| Using Serial Port with BBB]]
