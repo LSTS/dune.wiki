@@ -1,1 +1,2 @@
-[Example2 main page] (https://github.com/LSTS/dune/wiki/Example2)
+[Example2 main page] (https://github.com/LSTS/dune/wiki/Example2) <br >
+[Next section: Producer and Consumer Task interaction] (https://github.com/LSTS/dune/wiki/Producer-and-consumer-task-interaction-ex2)
