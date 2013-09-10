@@ -3,7 +3,7 @@ In this task, we will compare the "Entity label" of the sender with the value of
 ``DH> python programs/scripts/dune-create-task.py . DuneAuthor Tutorials/TempCons``
 
 
-This will create TempCons task. Go to the TempCons directory and open the Task.cpp using a text editor so that you can make changes to it. To use the temperature value produced by the [producer task](https://github.com/LSTS/dune/wiki/producerTask) we need first to bind the message from IMC and write a consume method.
+This will create TempCons task. Go to the TempCons directory and open the Task.cpp using a text editor so that you can make changes to it.
 ````
 #include <DUNE/DUNE.hpp>
 
