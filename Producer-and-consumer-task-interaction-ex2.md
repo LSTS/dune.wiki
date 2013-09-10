@@ -36,3 +36,5 @@ When we execute the prodcon.ini in the build directory, then the output can be s
 [2013/09/05 12:42:14] - MSG [Tutorials.TempCons] >> Source entity (Task instance) ID is: 6
 [2013/09/05 12:42:14] - MSG [Tutorials.TempCons] >> Temperature is 37.000000, from Producer1
 ````
+[Example2 main page] (https://github.com/LSTS/dune/wiki/Example2)  
+[DUNE Wiki] (https://github.com/LSTS/dune/wiki)
