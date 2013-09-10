@@ -1,7 +1,13 @@
+In this task, we will compare the "Entity label" of the sender with the value of the "Target producer" in the "ini" file, and then consume the temperature value produced. We will first create a 'Cons' task. For this, execute the following command
+
+``DH> python programs/scripts/dune-create-task.py . DuneAuthor Tutorials/TempCons``
+
+
+This will create TempCons task. Go to the TempCons directory and open the Task.cpp using a text editor so that you can make changes to it. To use the temperature value produced by the [producer task](https://github.com/LSTS/dune/wiki/producerTask) we need first to bind the message from IMC and write a consume method.
 ````
 #include <DUNE/DUNE.hpp>
 
-namespace Workshop
+namespace Tutorials
 {
   namespace TempCons
   {
@@ -17,7 +23,7 @@ namespace Workshop
       {
        param("Target Producer", m_trg_prod)
         .description("Target producer to read from")
-        .defaultValue("Producer5");
+        .defaultValue("Producer");
 
         bind<IMC::Temperature>(this);
       }
