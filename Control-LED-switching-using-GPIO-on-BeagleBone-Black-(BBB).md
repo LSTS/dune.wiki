@@ -58,14 +58,14 @@ The Memory class is a dune utility which is used to clear the pointer (m_out in 
         while (!stopping())
         {
            m_out->setValue(1);
-           Delay::wait(1.0)
+           Delay::wait(1.0);
            m_out->setValue(0);
-           Delay::wait(1.0)
+           Delay::wait(1.0);
         }
       }
 ```
 
-8. The Task is now ready and you can compile it. To run this task we will not create a configuration file gpoiex.ini as
+8. The Task is now ready and you can compile it. To run this task we will now create a configuration file gpoiex.ini as
 ```c++
 [Include ../../common/transports.ini]
 
