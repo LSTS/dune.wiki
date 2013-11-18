@@ -31,3 +31,11 @@ If you get an UTF-8 related error during compilation, change encoding in IMC.xml
 
 ### Example (Using the producer-consumer task) 
 We are going to try the interaction using the producer-consumer task example introduced before. 
+
+Open your prodcon.ini file and add the following lines:
+[Transports.UDP]
+Enabled 			= Always
+Entity Label 	= UDP
+Transports 		= Temperature
+Local Port 		= 6002
+Static Destinations 	= 127.0.0.1:6006
