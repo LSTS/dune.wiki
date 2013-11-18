@@ -36,8 +36,12 @@ Open your prodcon.ini file and add the following lines:
 ````
 [Transports.UDP]
 Enabled 		= Always
-Entity Label 	        = UDP
+Entity Label 	= UDP
 Transports 		= Temperature
 Local Port 		= 6002
 Static Destinations 	= 127.0.0.1:6006
 ````
+
+6002 is designated port of Dune, and 6006 is the port of Matlab. Change the IP address of the destination if you need to. 
+
+Run it in Dune: ``DBuild>$ ./dune -c ../etc/development/producer``
