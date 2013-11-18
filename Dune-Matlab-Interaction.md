@@ -9,6 +9,7 @@ The following are the requirements for this task.
 
 ## How to get libimc.jar
 Check if your libimc.jar has version 5.3.0. If not follow the steps below to get the updated version. 
+
 1) Have **JDK 1.6** or later and **ant** installed
 
 2) Clone the repository in https://github.com/LSTS/imcjava
