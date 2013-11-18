@@ -23,4 +23,7 @@ Check if your libimc.jar has version 5.3.0. If not follow the steps below to get
 6) Generate a new distribution: ``ant dist``
 
 7) (optional) Rename the file to libimc.jar: ``mv dist/imc-src-* libimc.jar``
+
+If you get an UTF-8 related error during compilation, change encoding in IMC.xml to iso-8859-1
+
 ## Example (Using the producer-consumer task) 
