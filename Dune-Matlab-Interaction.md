@@ -44,4 +44,15 @@ Static Destinations 	= 127.0.0.1:6006
 
 6002 is designated port of Dune, and 6006 is the port of Matlab. Change the IP address of the destination if you need to. 
 
-Run it in Dune: ``DBuild>$ ./dune -c ../etc/development/producer``
+Run it in Dune: ``DBuild>$ ./dune -c ../etc/development/prodcon``
+
+Open the Matlab and run the following commands: 
+````
+javaaddpath('yourpath/libimc.jar')
+import pt.up.fe.dceg.neptus.imc.*
+import pt.up.fe.dceg.neptus.imc.net.*
+conn = StaticIMCConnection('127.0.0.1', 6002, 6006);
+temp = conn.recv('Temperature',100);
+
+
+````
