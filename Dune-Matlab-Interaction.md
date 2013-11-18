@@ -30,7 +30,7 @@ If you get an UTF-8 related error during compilation, change encoding in IMC.xml
 
 
 ### Example (Using the producer-consumer task) 
-We are going to try the interaction using the [producer-consumer task] (https://github.com/LSTS/dune/wiki/ConsumerTask) example introduced before. 
+We are going to try the interaction using the [producer-consumer task] (https://github.com/LSTS/dune/wiki/producerTask) example introduced before. 
 
 Open your _prodcon.ini_ and add the following lines:
 ````
