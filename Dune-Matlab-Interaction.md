@@ -25,14 +25,14 @@ Check if your libimc.jar has version 5.3.0. If not follow the steps below to get
 
 7) (optional) Rename the file to libimc.jar: ``mv dist/imc-src-* libimc.jar``
 
-If you get a JDK related error during compilation, try updating it to the newest version. 
+If you get a JDK related error during compilation, try updating it to the latest version. 
 If you get an UTF-8 related error during compilation, change encoding in IMC.xml to iso-8859-1.
 
 
 ### Example (Using the producer-consumer task) 
 We are going to try the interaction using the [producer-consumer task] (https://github.com/LSTS/dune/wiki/ConsumerTask) example introduced before. 
 
-Open your prodcon.ini file and add the following lines:
+Open your _prodcon.ini_ and add the following lines:
 ````
 [Transports.UDP]
 Enabled 		= Always
@@ -43,7 +43,7 @@ Static Destinations 	= 127.0.0.1:6006
 ````
 Here, 6002 is designated port of Dune, and 6006 is the port of Matlab. Change the IP address of the destination if you need to. 
 
-Run this ini in Dune: ``DBuild>$ ./dune -c ../etc/development/prodcon``.
+Run _prodcon.ini_ in Dune: ``DBuild>$ ./dune -c ../etc/development/prodcon``.
 Dune should now be creating temperature values and send them to the destination port. 
 
 Open the Matlab and run the following commands: 
