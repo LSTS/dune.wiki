@@ -16,11 +16,11 @@ Check if your libimc.jar has version 5.3.0. If not follow the steps below to get
 
 3) (optional) Update the IMC definitions found in <clone_dir>/src/msgdefs/IMC.xml
 
-4) Change directory to the newly cloned repository: 'cd <clone_dir>'
+4) Change directory to the newly cloned repository: ``cd <clone_dir>``
 
-5) Generate the new message classes: 'ant generated'
+5) Generate the new message classes: ``ant generated``
 
-6) Generate a new distribution: 'ant dist'
+6) Generate a new distribution: ``ant dist``
 
-7) (optional) Rename the file to libimc.jar: 'mv dist/imc-src-* libimc.jar'
+7) (optional) Rename the file to libimc.jar: ``mv dist/imc-src-* libimc.jar``
 ## Example (Using the producer-consumer task) 
