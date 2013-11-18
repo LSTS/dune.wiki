@@ -29,7 +29,7 @@ If you get a JDK related error during compilation, try updating it to the latest
 If you get an UTF-8 related error during compilation, change encoding in IMC.xml to iso-8859-1.
 
 
-### Example (Using the producer-consumer task) 
+### Example (using the producer-consumer task) 
 We are going to try the interaction using the [producer-consumer task] (https://github.com/LSTS/dune/wiki/producerTask) example introduced before. 
 
 Open your _prodcon.ini_ and add the following lines:
