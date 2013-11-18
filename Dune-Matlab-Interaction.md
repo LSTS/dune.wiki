@@ -45,6 +45,7 @@ Static Destinations 	= 127.0.0.1:6006
 6002 is designated port of Dune, and 6006 is the port of Matlab. Change the IP address of the destination if you need to. 
 
 Run it in Dune: ``DBuild>$ ./dune -c ../etc/development/prodcon``
+Dune should now be creating temperature values and send them to the destination port. 
 
 Open the Matlab and run the following commands: 
 ````
@@ -52,7 +53,9 @@ javaaddpath('yourpath/libimc.jar')
 import pt.up.fe.dceg.neptus.imc.*
 import pt.up.fe.dceg.neptus.imc.net.*
 conn = StaticIMCConnection('127.0.0.1', 6002, 6006);
-temp = conn.recv('Temperature',100);
-
-
+temp = conn.recv('Temperature',2000);
+tempvalue = temp.getValue;
 ````
+This should return the temperature value at the time Matlab receives the signal.  
+
+
