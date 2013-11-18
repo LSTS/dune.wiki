@@ -1,13 +1,13 @@
 This is a guide to Dune-Matlab interaction. An example of Dune sending a signal and Matlab receiving it is provided. 
 
-## Requirements
+### Requirements
 The following are the requirements for this task.
 * updated **libimc.jar** - To obtain the updated version of it, see "How to get libimc.jar"
 * updated Dune
 * Ubuntu 10.04 (or newer) or similar distribution with kernel 2.6 (or newer)
 * MATLAB 
 
-## How to get libimc.jar
+### How to get libimc.jar
 Check if your libimc.jar has version 5.3.0. If not follow the steps below to get the updated version. 
 
 1) Have **JDK 1.6** or later and **ant** installed
@@ -27,5 +27,5 @@ Check if your libimc.jar has version 5.3.0. If not follow the steps below to get
 If you get a JDK related error during compilation, try updating it to the newest version. 
 If you get an UTF-8 related error during compilation, change encoding in IMC.xml to iso-8859-1.
 
-## Example (Using the producer-consumer task) 
+### Example (Using the producer-consumer task) 
 Having obtained the updated **libimc.jar**, 
