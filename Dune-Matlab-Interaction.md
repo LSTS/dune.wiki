@@ -30,4 +30,4 @@ If you get an UTF-8 related error during compilation, change encoding in IMC.xml
 
 
 ### Example (Using the producer-consumer task) 
-Having obtained the updated **libimc.jar**, 
+We are going to try the interaction using the producer-consumer task example introduced before. 
