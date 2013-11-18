@@ -41,9 +41,9 @@ Transports 		= Temperature
 Local Port 		= 6002
 Static Destinations 	= 127.0.0.1:6006
 ````
+Here, 6002 is designated port of Dune, and 6006 is the port of Matlab. Change the IP address of the destination if you need to. 
 
-6002 is designated port of Dune, and 6006 is the port of Matlab. Change the IP address of the destination if you need to. 
-Run it in Dune: ``DBuild>$ ./dune -c ../etc/development/prodcon``.
+Run this ini in Dune: ``DBuild>$ ./dune -c ../etc/development/prodcon``.
 Dune should now be creating temperature values and send them to the destination port. 
 
 Open the Matlab and run the following commands: 
