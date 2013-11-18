@@ -2,8 +2,8 @@ This is a guide to Dune-Matlab interaction. An example of Dune sending a signal 
 
 ### Requirements
 The following are the requirements for this task.
-* updated **libimc.jar** - To obtain the updated version of it, see "How to get libimc.jar"
-* updated Dune
+* Updated **libimc.jar** - To obtain the updated version of it, see "How to get libimc.jar"
+* Updated Dune
 * Ubuntu 10.04 (or newer) or similar distribution with kernel 2.6 (or newer)
 * MATLAB 
 
