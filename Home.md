@@ -31,3 +31,4 @@ different CPU architectures and operating systems.
 * [[Version Control System]]
 * [[Naming Files and Directories]]
 * [[Style Guide]]
+* [[Static Analysis]
