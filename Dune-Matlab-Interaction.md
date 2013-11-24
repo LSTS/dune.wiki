@@ -32,7 +32,7 @@ If you get an UTF-8 related error during compilation, change encoding in IMC.xml
 ### Example (using the producer-consumer task) 
 We are going to try the interaction using the [producer-consumer task] (https://github.com/LSTS/dune/wiki/producerTask) example introduced before. 
 
-Open your _prodcon.ini_ and add the following lines:
+Open your _prodcon.ini_ and add following lines:
 ````
 [Transports.UDP]
 Enabled 		= Always
@@ -57,4 +57,35 @@ tempvalue = temp.getValue;
 ````
 This should return the temperature value at the time Matlab receives the signal.  
 
+Now, lets try to use Matlab as the producer of the task we just ran. In Matlab, we will produce the temperature values that updates every second and send these messages to Dune which will report these values on screen. Open up _consumer.ini_ and insert following lines:
+````
+[Transports.UDP]
+Enabled 		= Always
+Entity Label 	= UDP
+Transports 		= Temperature
+Local Port 		= 6002
+Static Destinations 	= 127.0.0.1:6006
+````
+Run _consumer.ini_ in Dune: ``DBuild>$ ./dune -c ../etc/development/consumer``.
 
+In Matlab, create an _m_ file as follows:
+````
+clear; clc; close all;
+javaaddpath('libimc.jar')
+import pt.up.fe.dceg.neptus.imc.*
+import pt.up.fe.dceg.neptus.imc.net.*
+conn = StaticIMCConnection('127.0.0.1', 6002, 6006);
+temp = IMCMessage('Temperature');
+
+value = 20
+
+for i = 1:100
+    temp.setValue('value', value);
+    conn.send(temp);
+    pause(1);
+    value = value + 1
+end
+```` 
+Run this in Matlab and you will see Dune reporting these temperature values just it did before. 
+
+To learn more about the Matlab syntax compatible with Dune, extract _libimc.jar_ and look at java files in folder pt/up/fe/dceg/neptus/imc and pt/up/fe/dceg/neptus/imc/net. 
