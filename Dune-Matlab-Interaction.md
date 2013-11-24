@@ -1,6 +1,6 @@
 This is a guide to Dune-Matlab interaction. An example of Dune sending a signal and Matlab receiving it is provided. 
 
-### Requirements
+## Requirements
 The following are the requirements for this task.
 * Updated **libimc.jar** - To obtain the updated version of it, see "How to get libimc.jar"
 * Updated Dune
@@ -8,7 +8,7 @@ The following are the requirements for this task.
 * MATLAB 
 
 
-### How to get libimc.jar
+## How to get libimc.jar
 Check if your libimc.jar has version 5.3.0. If not follow the steps below to get the updated version. 
 
 1) Have **JDK 1.6** or later and **ant** installed
@@ -29,9 +29,10 @@ If you get a JDK related error during compilation, try updating it to the latest
 If you get an UTF-8 related error during compilation, change encoding in IMC.xml to iso-8859-1.
 
 
-### Example (using the producer-consumer task) 
+## Example (using the producer-consumer task) 
 We are going to try the interaction using the [producer-consumer task] (https://github.com/LSTS/dune/wiki/producerTask) example introduced before. 
 
+### Dune sending a message, Matlab receiving
 Open your _prodcon.ini_ and add following lines:
 ````
 [Transports.UDP]
@@ -57,7 +58,10 @@ tempvalue = temp.getValue;
 ````
 This should return the temperature value at the time Matlab receives the signal.  
 
-Now, lets try to use Matlab as the producer of the task we just ran. In Matlab, we will produce the temperature values that updates every second and send these messages to Dune which will report these values on screen. Open up _consumer.ini_ and insert following lines:
+### Matlab sending a message, Dune receiving
+Now, let's try to use Matlab as the producer of the above task. In Matlab, we will produce the temperature message that updates every second and send it to Dune which will report the temperature values on screen. 
+
+Open up _consumer.ini_ and insert following lines:
 ````
 [Transports.UDP]
 Enabled 		= Always
