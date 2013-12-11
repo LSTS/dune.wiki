@@ -4,7 +4,7 @@ This tutorial assumes you have read [[Obtaining the Source Code]] beforehand.
 
 ### Steps
 
-1. Open the project file _**CMakeLists.txt**_ that can be found on the DUNE's root folder.
+1. Open the configuration project file _**CMakeLists.txt**_ that can be found on the DUNE's root folder.
 
 2. Build your project - _CMake Wizard_: Create a dedicated folder for your Qt build location/workspace. Press "_Next_".
 
