@@ -12,9 +12,7 @@ This tutorial assumes you have read [[Obtaining the Source Code]] beforehand.
 
 4. Whenever you to compile press **build** on the bottom left corner. 
 
- 
-
 ### Helpful Information
 
 * Qt Creator supports CMake configuration files, which are broadly used on DUNE.
-* Don't edit the CMakeList.txt files if you don't know what you are doing.
+* Do not edit the CMakeList.txt files if you don't know what you are doing.
