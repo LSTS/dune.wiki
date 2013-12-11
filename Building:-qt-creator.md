@@ -16,3 +16,4 @@ This tutorial assumes you have read [[Obtaining the Source Code]] beforehand.
 
 * Qt Creator supports CMake configuration files, which are broadly used on DUNE.
 * Do not edit the CMakeList.txt files if you don't know what you are doing.
+* Qt Creator natively supports integration with various Source Control Management, including Git.
