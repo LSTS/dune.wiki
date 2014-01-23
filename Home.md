@@ -17,14 +17,15 @@ different CPU architectures and operating systems.
 5. [[Building: Qt Creator]]
 6. [[Building: Microsoft Visual Studio]]
 7. [[Example: DUNE "How to create tasks"|Example1]]
-8. [[Example: DUNE "Advanced task interactions (under development)"|Example2]]
-9. [[Example: Control LEDs with GPIO on BBB|Control-LED-switching-using-GPIO-on-BeagleBone-Black-(BBB)]]
-10. [[Example: Motor control GPIO on BBB|Motor control with GPIO on BBB]]
-11. [[Example: Using Serial Port with BBB| Using Serial Port with BBB]]
-12. [[Example: Using PWM with BBB| Using PWM with BBB]]
-13. [[Example: Using I2C with BBB| Using I2C with BBB]]
-14. [[Running a UAV simulation with ArduPilot]]
-15. [[Checking system for external library]]
+8. [[Example: DUNE "Advanced task interactions"|Example2]]
+9. [[Example: DUNE "Interaction with MatLab"|Dune-Matlab-Interaction]]
+10. [[Example: Control LEDs with GPIO on BBB|Control-LED-switching-using-GPIO-on-BeagleBone-Black-(BBB)]]
+11. [[Example: Motor control GPIO on BBB|Motor control with GPIO on BBB]]
+12. [[Example: Using Serial Port with BBB| Using Serial Port with BBB]]
+13. [[Example: Using PWM with BBB| Using PWM with BBB]]
+14. [[Example: Using I2C with BBB| Using I2C with BBB]]
+15. [[Running a UAV simulation with ArduPilot]]
+16. [[Checking system for external library]]
 
 
 ## Resources for Developers
