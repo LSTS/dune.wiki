@@ -2,7 +2,7 @@ This is a guide to Dune-Matlab interaction. An example of Dune sending a signal 
 
 ## Requirements
 The following are the requirements for this task.
-* Updated **libimc.jar** - To obtain the updated version of it, see "How to get libimc.jar"
+* Updated **libimc.jar** - To obtain the updated version of it, see "How to get libimc.jar" below
 * Updated Dune
 * Ubuntu 10.04 (or newer) or similar distribution with kernel 2.6 (or newer)
 * MATLAB 
@@ -90,6 +90,6 @@ for i = 1:100
     value = value + 1
 end
 ```` 
-Run this in Matlab and you will see Dune reporting these temperature values just it did before. 
+Run this in Matlab and you will see Dune reporting these temperature values just as it did before. 
 
 To learn more about the Matlab syntax compatible with Dune, extract _libimc.jar_ and look at java files in folder pt/up/fe/dceg/neptus/imc and pt/up/fe/dceg/neptus/imc/net. 
