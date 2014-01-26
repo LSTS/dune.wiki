@@ -50,8 +50,8 @@ Dune should now be creating increasing values of temperature with increment of 1
 Open the Matlab and run the following commands: 
 ````
 javaaddpath('yourpath/libimc.jar')
-import pt.up.fe.dceg.neptus.imc.*
-import pt.up.fe.dceg.neptus.imc.net.*
+import pt.lsts.imc.*
+import pt.lsts.imc.net.*
 conn = StaticIMCConnection('127.0.0.1', 6002, 6006);
 temp = conn.recv('Temperature',2000);
 tempvalue = temp.getValue;
@@ -76,8 +76,8 @@ In Matlab, create an _m_ file as follows:
 ````
 clear; clc; close all;
 javaaddpath('libimc.jar')
-import pt.up.fe.dceg.neptus.imc.*
-import pt.up.fe.dceg.neptus.imc.net.*
+import pt.lsts.imc.*
+import pt.lsts.imc.net.*
 conn = StaticIMCConnection('127.0.0.1', 6002, 6006);
 temp = IMCMessage('Temperature');
 
