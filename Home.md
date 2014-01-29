@@ -34,3 +34,5 @@ different CPU architectures and operating systems.
 * [[Naming Files and Directories]]
 * [[Style Guide]]
 * [[Static Analysis]]
+
+For discussion of anything related to DUNE or our toolchain join our [google group](https://groups.google.com/forum/#!forum/lsts-toolchain).
