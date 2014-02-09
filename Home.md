@@ -32,6 +32,7 @@ different CPU architectures and operating systems.
 
 * [[Git: Introduction]]
 * [[Git: Commit Messages]]
+* [[Git: Releases]]
 * [[Naming Files and Directories]]
 * [[Style Guide]]
 * [[Static Analysis]]
