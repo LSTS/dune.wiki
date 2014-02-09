@@ -39,7 +39,7 @@ Patch releases are small fixes to an already existing release. For
 example, release 2.4.1 is a patch release of version 2.4.0. To perform
 this type of release, proceed as follows:
 
-- Checkout the branch release/dune-A.B.x.
+- Checkout the branch 'release/dune-A.B.x'.
 
 - Set the CMake variables described above.
 
