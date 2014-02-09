@@ -30,7 +30,7 @@ different CPU architectures and operating systems.
 
 ## Resources for Developers
 
-* [[Version Control System]]
+* [[Git: Introduction]]
 * [[Git: Commit Messages]]
 * [[Naming Files and Directories]]
 * [[Style Guide]]
