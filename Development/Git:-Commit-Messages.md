@@ -67,3 +67,13 @@ External and Vendor Files
 
   * Vendor: LZ4: Added library.
   * Vendor: Pthreads-win32: Updated to version 2.9.1.
+
+Configurations
+-----
+
+- Commit messages for systems' configurations shall be of the form *Conf: [Config]: [MESSAGE].*, where *[Config]* is the path to the configuration file inside the *etc/* folder, without the *.ini* extension.
+
+  Examples:
+
+  * Conf: lauv-noptilus-2: Using more explicit power channel name.
+  * Conf: development/ardupilot-testbed: Moving development systems to appropriate directory.
