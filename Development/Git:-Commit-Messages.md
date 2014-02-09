@@ -47,7 +47,7 @@ Programs and Scripts
 --------------------
 
 - Commit messages for files under the 'programs' folder, shall be of the
-  form *Programs: [PROGRAM]: [MESSAGE]*, where *[PROGRAM]* is the name of
+  form *Programs: [PROGRAM]: [MESSAGE].*, where *[PROGRAM]* is the name of
   the program in question.
 
   Examples:
@@ -60,7 +60,7 @@ External and Vendor Files
 -------------------------
 
 - Commit messages for files under the 'vendor' folder shall be of the form
-  *Vendor: [PRODUCT]: [MESSAGE]*, where *[PRODUCT]* is the canonical name
+  *Vendor: [PRODUCT]: [MESSAGE].*, where *[PRODUCT]* is the canonical name
   of the library or project in question.
 
   Examples:
