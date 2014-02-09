@@ -1,5 +1,5 @@
 Document every commit meaningfully. Commit messages shall have the generic
-form *"[MODULE]: [MESSAGE]."*, where *[MESSAGE]* is one or more *full*
+form *[MODULE]: [MESSAGE].*, where *[MESSAGE]* is one or more *full*
 English sentences describing what was changed, added or removed.
 
 CMake Files
@@ -7,7 +7,7 @@ CMake Files
 
 - Changes to the file *CMakeLists.txt* or files residing in the
   *cmake* folder shall have a commit message of the form *CMake:
-  *[MESSAGE].*.
+  [MESSAGE].*.
 
   Examples:
 
