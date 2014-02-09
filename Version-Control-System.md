@@ -1,5 +1,3 @@
-# Version Control System
-
 DUNE's repository is hosted using Git. You should learn to use the Git
 client (or any other available front-end), studying the advantages and
 limitations of the system before compromising any part of the
