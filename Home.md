@@ -31,6 +31,7 @@ different CPU architectures and operating systems.
 ## Resources for Developers
 
 * [[Version Control System]]
+* [[Git: Commit Messages]]
 * [[Naming Files and Directories]]
 * [[Style Guide]]
 * [[Static Analysis]]
