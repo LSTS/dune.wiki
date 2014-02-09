@@ -1,4 +1,4 @@
-Peforming Static Analysys with Clang Static Analyzer
+Performing Static Analysis with Clang Static Analyzer
 ====================================================
 
 ```sh
