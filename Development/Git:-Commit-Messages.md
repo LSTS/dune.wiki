@@ -71,7 +71,7 @@ External and Vendor Files
 Configurations
 -----
 
-- Commit messages for systems' configurations shall be of the form *Conf: [Config]: [MESSAGE].*, where *[Config]* is the path to the configuration file inside the *etc/* folder, without the *.ini* extension.
+- Commit messages for systems' configurations shall be of the form *Config: [CONFIG]: [MESSAGE].*, where *[CONFIG]* is the path to the configuration file inside the *etc/* folder, without the *.ini* extension.
 
   Examples:
 
