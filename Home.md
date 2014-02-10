@@ -31,7 +31,7 @@ different CPU architectures and operating systems.
 
 ## Resources for Developers
 
-* [[Resources]]
+* [[Mailing List and Websites]]
 * [[Git: Introduction]]
 * [[Git: Commit Messages]]
 * [[Git: Releases]]
