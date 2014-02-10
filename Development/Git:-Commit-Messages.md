@@ -75,5 +75,5 @@ Configurations
 
   Examples:
 
-  * Conf: lauv-noptilus-2: Using more explicit power channel name.
-  * Conf: development/ardupilot-testbed: Moving development systems to appropriate directory.
+  * Config: lauv-noptilus-2: Using more explicit power channel name.
+  * Config: development/ardupilot-testbed: Moving development systems to appropriate directory.
