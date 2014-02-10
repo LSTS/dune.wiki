@@ -31,11 +31,9 @@ different CPU architectures and operating systems.
 
 ## Resources for Developers
 
+* [[Resources]]
 * [[Git: Introduction]]
 * [[Git: Commit Messages]]
 * [[Git: Releases]]
 * [[Style Guide]]
 * [[Static Analysis]]
-
-For discussion of anything related to DUNE or our toolchain join our google group lsts-toolchain:
-`https://groups.google.com/forum/#!forum/lsts-toolchain`
