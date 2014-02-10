@@ -37,4 +37,5 @@ different CPU architectures and operating systems.
 * [[Style Guide]]
 * [[Static Analysis]]
 
-For discussion of anything related to DUNE or our toolchain join our [google group](https://groups.google.com/forum/#!forum/lsts-toolchain).
+For discussion of anything related to DUNE or our toolchain join our google group lsts-toolchain:
+`https://groups.google.com/forum/#!forum/lsts-toolchain`
