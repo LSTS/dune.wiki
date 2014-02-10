@@ -49,7 +49,7 @@ namespace Tutorials
 DUNE_TASK
 ````
 [Example2 main page] (https://github.com/LSTS/dune/wiki/Example2) <br />
-[Next Section: Consumer Task] (https://github.com/LSTS/dune/wiki/ConsumerTask_Ex2)
+[Next Section: Consumer Task] (https://github.com/LSTS/dune/wiki/ConsumerTask-ex2)
 
 
 
