@@ -30,6 +30,8 @@ DUNE Core
   class.
   * DUNE/Math: Removed seldom used Vector class.
 
+- If the module changed is DUNE/IMC, and it uses a new IMC.xml, that file may also be included in the same commit.
+
 Tasks
 -----
 
