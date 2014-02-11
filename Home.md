@@ -27,7 +27,7 @@ different CPU architectures and operating systems.
 15. [[Example: Using I2C with BBB| Using I2C with BBB]]
 16. [[Running a UAV simulation with ArduPilot]]
 17. [[Checking system for external library]]
-18. [[Using and creating configuration files]]
+18. [[Additional configuration file features]]
 
 
 ## Resources for Developers
