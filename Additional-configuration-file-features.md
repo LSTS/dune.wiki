@@ -31,7 +31,7 @@ Dune can now be started with
 `./dune -c myConfig -p SimulationRC`
 
 
-#### Manually Eneble a task
+#### Manually Enable a task
 Even though a task is set to `Enabled = Never`, it might still me activated from within the code. 
 
 #### Update parameters online
