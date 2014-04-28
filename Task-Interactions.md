@@ -1,5 +1,5 @@
-## DUNE: "Advanced task interactions"
 This example is similar to the "How to create tasks" with the addition of: <br />
+
 1. The temperature value is pulled from the "ini" file instead of hard coding it. <br />
 2. Calling two producer tasks. <br />
 3. Let the consumer choose one of the producers then display the temperature. <br />
