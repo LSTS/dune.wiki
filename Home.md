@@ -10,20 +10,36 @@ different CPU architectures and operating systems.
 
 ## Tutorials
 
+### Starting
+
 1. [[Installing Prerequisites]]
-2. [[Obtaining the Source Code]]
-3. [[Building: Unix Command Line]]
-4. [[Building: Eclipse]]
-5. [[Building: Qt Creator]]
-6. [[Building: Microsoft Visual Studio]]
-7. [[Building: Generating code for new IMC messages]]
-8. [[Building: Checking for external Library|Checking system for external library]]
-9. [[Example: How to create tasks|Example1]]
-10. [[Example: Task Interactions|Task-Interactions]]
-11. [[Example: Interact with MatLab|Dune-Matlab-Interaction]]
-12. [[Example: Control LEDs with GPIO on BeagleBone Black|Control-LED-switching-using-GPIO-on-BeagleBone-Black-(BBB)]]
-13. [[Example: Running a UAV simulation with ArduPilot|Running a UAV simulation with ArduPilot]]
-14. [[Additional configuration file features]]
+1. [[Obtaining the Source Code]]
+
+### Building
+
+1. [[Building: Unix Command Line]]
+1. [[Building: Eclipse]]
+1. [[Building: Qt Creator]]
+1. [[Building: Microsoft Visual Studio]]
+1. [[Building: Generating code for new IMC messages]]
+1. [[Building: Checking for external Library|Checking system for external library]]
+
+### Learn the Basics
+
+1. [[Learn the Basics: How to create tasks|Example1]]
+1. [[Learn the Basics: Task Interactions|Task-Interactions]]
+
+### Advanced
+
+1. [[Advanced: Configuration Features|Additional configuration file features]]
+1. [[Advanced: Replay a Log file back to DUNE|Replay a Log file back to DUNE]]
+
+### Examples
+
+1. [[Example: Interact with MatLab|Dune-Matlab-Interaction]]
+1. [[Example: Control LEDs with GPIO on BeagleBone Black|Control-LED-switching-using-GPIO-on-BeagleBone-Black-(BBB)]]
+1. [[Example: Running a UAV simulation with ArduPilot|Running a UAV simulation with ArduPilot]]
+
 
 
 ## Resources for Developers
