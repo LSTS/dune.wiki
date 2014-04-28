@@ -10,20 +10,20 @@ different CPU architectures and operating systems.
 
 ## Tutorials
 
-* [[Installing Prerequisites]]
-* [[Obtaining the Source Code]]
-* [[Building: Unix Command Line]]
-* [[Building: Eclipse]]
-* [[Building: Qt Creator]]
-* [[Building: Microsoft Visual Studio]]
-* [[Building: Generating code for new IMC messages]]
-* [[Building: Checking for external Library|Checking system for external library]]
-* [[Example: How to create tasks|Example1]]
-* [[Example: Task Interactions|Task-Interactions]]
-* [[Example: Interact with MatLab|Dune-Matlab-Interaction]]
-* [[Example: Control LEDs with GPIO on BeagleBone Black|Control-LED-switching-using-GPIO-on-BeagleBone-Black-(BBB)]]
-* [[Example: Running a UAV simulation with ArduPilot|Running a UAV simulation with ArduPilot]]
-* [[Additional configuration file features]]
+1. [[Installing Prerequisites]]
+2. [[Obtaining the Source Code]]
+3. [[Building: Unix Command Line]]
+4. [[Building: Eclipse]]
+5. [[Building: Qt Creator]]
+6. [[Building: Microsoft Visual Studio]]
+7. [[Building: Generating code for new IMC messages]]
+8. [[Building: Checking for external Library|Checking system for external library]]
+9. [[Example: How to create tasks|Example1]]
+10. [[Example: Task Interactions|Task-Interactions]]
+11. [[Example: Interact with MatLab|Dune-Matlab-Interaction]]
+12. [[Example: Control LEDs with GPIO on BeagleBone Black|Control-LED-switching-using-GPIO-on-BeagleBone-Black-(BBB)]]
+13. [[Example: Running a UAV simulation with ArduPilot|Running a UAV simulation with ArduPilot]]
+14. [[Additional configuration file features]]
 
 
 ## Resources for Developers
