@@ -18,7 +18,7 @@ different CPU architectures and operating systems.
 6. [[Building: Microsoft Visual Studio]]
 7. [[Building: Generating code for new IMC messages]]
 8. [[Example: How to create tasks|Example1]]
-9. [[Example: Task Interactions|Task-Interactions]
+9. [[Example: Task Interactions|Task-Interactions]]
 10. [[Example: DUNE "Interaction with MatLab"|Dune-Matlab-Interaction]]
 11. [[Example: Control LEDs with GPIO on BBB|Control-LED-switching-using-GPIO-on-BeagleBone-Black-(BBB)]]
 16. [[Running a UAV simulation with ArduPilot]]
