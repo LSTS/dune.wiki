@@ -60,7 +60,7 @@ Next :
 This will create a JSBSim executable in the src/ folder inside the JSBsim folder.
 Then:
 
-	$ ./autogen --enable-libraries
+	$ ./autogen.sh --enable-libraries
 
 And finally:
 
