@@ -45,6 +45,16 @@ Tasks
   Velocity Sensors.
   * Power/PCTLv2: Ignore broadcast PowerChannelControl to main channel.
 
+Multiple Tasks
+--------------
+
+- If the same change is applied to multiple files (for instance more than 5 Tasks), then
+  the commit message shall be of the form *[MESSAGE]*.
+
+  Examples:
+
+  * Filter EstimatedState messages by source system.
+
 Programs and Scripts
 --------------------
 
