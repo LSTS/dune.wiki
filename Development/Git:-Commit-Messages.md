@@ -48,8 +48,9 @@ Tasks
 Multiple Tasks
 --------------
 
-- If the same change is applied to multiple files (for instance more than 5 Tasks), then
-  the commit message shall be of the form *[MESSAGE]*.
+- If the same exact change is applied to multiple files (e.g: more than 5 Tasks),
+  then all changes modifications can be committed at once. The commit message
+  shall be of the form *[MESSAGE]*.
 
   Examples:
 
