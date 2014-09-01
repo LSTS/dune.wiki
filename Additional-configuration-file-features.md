@@ -1,6 +1,6 @@
 ### (Under Construction)
 
-This page assumes you are familiar with the basics of a configuration file, as described in the other examples. 
+This page assumes you are familiar with the basics of a configuration file, as described for instance in [the first tutorial](https://github.com/LSTS/dune/wiki/Producer-and-consumer-task-interaction-ex2)
 
 ### What each task must provide
 
