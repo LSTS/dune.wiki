@@ -33,7 +33,7 @@ For practical reasons, it can be beneficial to divide one large configuration fi
 
 The difference between the two is that a failiure to find the described file will terminate the program when using `Require`, while `Include` will simply print a warning. Use the latter with caution. 
 
-For inspiration, see how the configuration file `lauv-seacon-1.cfg` requires several sub-files (which again can include other configuration files). 
+For inspiration, see how the configuration file `lauv-seacon-1.ini` requires several sub-files (which again can include other configuration files). 
 
 ### Defining vehicle name
 The name of the vehicle is defined under the pseudo-task `[General]`. This section must be included for communication with neptus or other vehicles. For instance:
