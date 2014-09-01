@@ -1,5 +1,4 @@
 
-
 This page assumes you are familiar with the basics of a configuration file, as described for instance in [the first tutorial](http://github.com/LSTS/dune/wiki/Producer-and-consumer-task-interaction-ex2)
 
 ### What each task must provide
@@ -7,9 +6,9 @@ This page assumes you are familiar with the basics of a configuration file, as d
 Each task must provide values for `Enabled` and `Entity Label`.
 
 ```
-# This task will be active in the Simulation and HIL profile
+# This task will be active in the Simulation and Hardware profile
 [SimulationSupervisor]
-Enabled      = Simulation, HIL
+Enabled      = Simulation, Hardware
 Entity Label = Simulation Supervisor
 ```
 
