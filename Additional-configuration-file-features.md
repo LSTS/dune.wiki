@@ -2,16 +2,33 @@ This page assumes you are familiar with the basics of a configuration file, as d
 
 ### Necessary task parameters
 
-Each task must provide values for the parameters `Enabled` and `Entity Label`.
+Each task must provide values for the parameters `Enabled` and `Entity Label`. The `Enabled` parameter describes when this particular task is enabled (that is, will actually run). `Entity Label` assigns the task a human readable name. This name is also used within the dune framework in various situations, e.g. to identify the source of an incomming IMC message. 
 
 ```
 # This task will be active in the Simulation and Hardware profile
 [SimulationSupervisor]
-Enabled      = Simulation, Hardware
+Enabled      = Always
 Entity Label = Simulation Supervisor
 ```
 
-"Enabled" can eiter be set to Never, Always or to a profile like Simulation or Hardware. It can also be set to several profiles, like above. 
+`Enabled` can eiter be set to Never, Always or to a profile like Simulation or Hardware. It can also be set to several profiles, see next example. 
+
+## Profiles
+A profile is a way to start your set of tasks with different configuration dependent on the situations. The profiles `Simulation` and `Hardware` are always available. For instance, when a UAV is started with the `Hardware` profile, it expects to be able to connect to a physical autopilot over a serial connection. But, if started in `Simulation`, it can be configured to connect to a local autopilot instance on the host. 
+
+## Multiple instances of the same task
+Instances of the same task (that may or may not run simultaneously) is distinguished by the name given after a `/` in the task specification. Consider the (not very realistic) example
+
+```
+[MyController/default]
+Enabled      = Always
+Entity Label = Default Controller
+
+[MyController/redundant]
+Enabled      = Hardware
+Entity Label = A redundant controller
+```
+When using the `Hardware` profile, two instances of the task `MyController` is started. In any other profile, only the task named `MyController/default` is run. 
 
 ### Creating custom profiles
 Sometimes, it might be useful to create additional profiles other than the default Simulation and Hardware profiles. This can easily be done in a configuration file like this: 
