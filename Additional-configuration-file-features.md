@@ -47,7 +47,7 @@ Vehicle = lauv-seacon-1
 The vehicle name supplied is used to find the vehicles IMC address. For this to work, the configuration file `common/imc-addresses.ini` must **always** be included. This is typically done within a basis-file for your vehicle group (see for instance `auv/basic.ini`).
 
 ### Profiles
-A profile is a way to start your set of tasks with different configuration dependent on the situations. The profiles `Simulation` and `Hardware` are always available. For instance, when a UAV is started with the `Hardware` profile, it expects to be able to connect to a physical autopilot over a serial connection. But, if started in `Simulation`, it can be configured to connect to a local autopilot instance on the host. 
+A profile is a way to start your set of tasks with different configuration dependent on the situation. The profiles `Simulation` and `Hardware` are always available. For instance, when a UAV is started with the `Hardware` profile, it expects to be able to connect to a physical autopilot over a serial connection. But, if started in `Simulation`, it can be configured to connect to a local autopilot instance on the host. 
 
 ### Multiple instances of the same task
 Instances of the same task (that may or may not run simultaneously) is distinguished by the name given after a `/` in the task specification. Consider the (not very realistic) example
