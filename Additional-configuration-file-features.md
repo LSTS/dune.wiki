@@ -13,6 +13,39 @@ Entity Label = Simulation Supervisor
 
 `Enabled` can eiter be set to Never, Always or to a profile like Simulation or Hardware. It can also be set to several profiles, see next example. 
 
+### Task path/naming convention
+The task is identified from the path/name given in the brackets. The path is written with a period (".") to separate subfolders. For instance, to start a task located in `src/Control/AUV/Attitude`, use
+
+```
+[Control.AUV.Attitude]
+Enabled      = Always
+Entity Label = AUV Attitude Controller
+```
+
+### Including sub-configuration files
+For practical reasons, it can be beneficial to divide one large configuration file into several smaller ones. Each small file can contain information about a task belonging to a logical group like Transports or Simulations. To include such sub-files, use
+
+```
+[Require auv/basic.ini]
+# or
+[Include auv/basic.ini]
+```
+
+The difference between the two is that a failiure to find the described file will terminate the program when using `Require`, while `Include` will simply print a warning. Use the latter with caution. 
+
+For inspiration, see how the configuration file `lauv-seacon-1.cfg` requires several sub-files (which again can include other configuration files). 
+
+### Defining vehicle name
+The name of the vehicle is defined under the pseudo-task `[General]`. This section must be included for communication with neptus or other vehicles. For instance:
+
+```
+[General]
+Vehicle = lauv-seacon-1
+```
+
+### The IMC address
+The vehicle name supplied is used to find the vehicles IMC address. For this to work, the configuration file `common/imc-addresses.ini` must **always** be included. This is typically done within a basis-file for your vehicle group (see for instance `auv/basic.ini`).
+
 ### Profiles
 A profile is a way to start your set of tasks with different configuration dependent on the situations. The profiles `Simulation` and `Hardware` are always available. For instance, when a UAV is started with the `Hardware` profile, it expects to be able to connect to a physical autopilot over a serial connection. But, if started in `Simulation`, it can be configured to connect to a local autopilot instance on the host. 
 
