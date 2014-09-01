@@ -2,7 +2,7 @@ This page assumes you are familiar with the basics of a configuration file, as d
 
 ### Necessary task parameters
 
-Each task must provide values for the parameters `Enabled` and `Entity Label`. The `Enabled` parameter describes when this particular task is enabled (that is, will actually run). `Entity Label` assigns the task a human readable name. This name is also used within the dune framework in various situations, e.g. to identify the source of an incomming IMC message. 
+Each task must provide values for the parameters `Enabled` and `Entity Label`. The `Enabled` parameter describes when this particular task is enabled (that is, will actually run). `Entity Label` assigns the task a human readable name. This name is also used within the dune framework in various situations, e.g. to identify the source of an incoming IMC message. 
 
 ```
 # This task will be active in the Simulation and Hardware profile
@@ -11,7 +11,7 @@ Enabled      = Always
 Entity Label = Simulation Supervisor
 ```
 
-`Enabled` can eiter be set to Never, Always or to a profile like Simulation or Hardware. It can also be set to several profiles, see next example. 
+`Enabled` can either be set to Never, Always or to a profile like Simulation or Hardware. It can also be set to several profiles, see next example. 
 
 ### Task path/naming convention
 The task is identified from the path/name given in the brackets. The path is written with a period (".") to separate subfolders. For instance, to start a task located in `src/Control/AUV/Attitude`, use
@@ -31,7 +31,7 @@ For practical reasons, it can be beneficial to divide one large configuration fi
 [Include auv/basic.ini]
 ```
 
-The difference between the two is that a failiure to find the described file will terminate the program when using `Require`, while `Include` will simply print a warning. Use the latter with caution. 
+The difference between the two is that a failure to find the described file will terminate the program when using `Require`, while `Include` will simply print a warning. Use the latter with caution. 
 
 For inspiration, see how the configuration file `lauv-seacon-1.ini` requires several sub-files (which again can include other configuration files). 
 
