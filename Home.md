@@ -33,6 +33,7 @@ different CPU architectures and operating systems.
 
 1. [[Advanced: Configuration Features|Additional configuration file features]]
 1. [[Advanced: Replay a Log file back to DUNE|Replay a Log file back to DUNE]]
+1. [[Working with IMC|Working with IMC]]
 
 ### Examples
 
