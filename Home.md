@@ -10,7 +10,8 @@ different CPU architectures and operating systems.
 
 ## Documentation
 
-Our [documentation](https://lsts.pt/dune/doc/) is maintained using [Doxygen](http://www.doxygen.org).
+* Check out more information about DUNE in [lsts.pt](http://lsts.pt/software/dune)
+* Documentation available [here](https://lsts.pt/dune/doc/).
 
 ## Tutorials
 
