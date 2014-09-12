@@ -8,6 +8,10 @@ provides an operating-system and architecture independent platform
 abstraction layer, written in C++, enhancing portability among
 different CPU architectures and operating systems.
 
+## Documentation
+
+Our documentation is maintained using [Doxygen](http://www.doxygen.org): [https://lsts.pt/dune/doc/](https://lsts.pt/dune/doc/)
+
 ## Tutorials
 
 ### Starting
