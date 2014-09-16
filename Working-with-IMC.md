@@ -19,7 +19,7 @@ should have the IMC specification in the build folder of DUNE.
 
 To tell the build system the IMC git branch, tag, or commit you are
 interested in using, use the CMake option **IMC_TAG**. For example, if you
-wish to use *IMC v5.4.0*, and dune sources are located in the relative path *../dune*, issue the following command:
+wish to use *IMC v5.4.0*, and dune sources are located in the relative path `../dune`, issue the following command:
 
 ```sh
 cmake -DIMC_TAG=imc-5.4.0 ../dune
