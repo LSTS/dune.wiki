@@ -45,6 +45,7 @@ different CPU architectures and operating systems.
 1. [[Example: Interact with MatLab|Dune-Matlab-Interaction]]
 1. [[Example: Control LEDs with GPIO on BeagleBone Black|Control-LED-switching-using-GPIO-on-BeagleBone-Black-(BBB)]]
 1. [[Example: Running a UAV simulation with ArduPilot|Running a UAV simulation with ArduPilot]]
+1. [[Example: Running a UAV simulation|Running a UAV simulation]]
 
 
 
