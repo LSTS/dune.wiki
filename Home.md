@@ -33,6 +33,7 @@ different CPU architectures and operating systems.
 
 1. [[Learn the Basics: How to create tasks|Example1]]
 1. [[Learn the Basics: Task Interactions|Task-Interactions]]
+1. [[Learn the Basics: Entities|Entities]]
 
 ### Advanced
 
