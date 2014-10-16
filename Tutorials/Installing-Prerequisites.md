@@ -12,7 +12,7 @@ Windows: http://www.cmake.org/files/v2.8/cmake-2.8.7-win32-x86.exe
 
 Linux: ``sudo apt-get install make``
 
-Windows: https://www.python.org/downloads/
+Windows:
 
 * ISO C++ 98 compliant compiler.
 
