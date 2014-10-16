@@ -12,7 +12,7 @@ Windows: http://www.cmake.org/files/v2.8/cmake-2.8.7-win32-x86.exe
 
 Linux: ``sudo apt-get install make``
 
-Windows: 
+Windows: https://www.python.org/downloads/
 
 * ISO C++ 98 compliant compiler.
 
@@ -26,7 +26,7 @@ Windows: Visual Studio, Dev-C++ (http://www.bloodshed.net/devcpp.html)
 
 Linux: ``sudo apt-get install python``
 
-Windows: 
+Windows: https://www.python.org/downloads/
 
 * Doxygen: used to generate documentation.
 
