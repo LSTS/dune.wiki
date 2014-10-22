@@ -14,11 +14,15 @@ Linux: ``sudo apt-get install make``
 
 Windows:
 
+1. MinGW GCC: Read "[How to Install MinGW](https://www3.ntu.edu.sg/home/ehchua/programming/howto/Cygwin_HowTo.html#mingw)".
+
+2. Cygwin GCC: Read "[How to Install Cygwin](https://www3.ntu.edu.sg/home/ehchua/programming/howto/Cygwin_HowTo.html#cygwin)". Make sure that you select "gcc", "g++", "gdb", and "make" packages under the "Devel" (Development) category - these packages are not part of the default installation.
+
 * ISO C++ 98 compliant compiler.
 
 Linux: ``sudo apt-get install g++``
 
-Windows: Visual Studio, Dev-C++ (http://www.bloodshed.net/devcpp.html)
+Windows: MinGW GCC (above), Cygwin GCC (above), Visual Studio, Dev-C++ (http://www.bloodshed.net/devcpp.html)
 
 ## Optional Software:
 
@@ -32,4 +36,4 @@ Windows: https://www.python.org/downloads/
 
 Linux: ``sudo apt-get install doxygen``
 
-Windows: 
+Windows: http://www.stack.nl/~dimitri/doxygen/download.html#srcbin
