@@ -48,7 +48,9 @@ different CPU architectures and operating systems.
 1. [[Example: Running a UAV simulation with ArduPilot|Running a UAV simulation with ArduPilot]]
 1. [[Example: Running a UAV simulation|Running a UAV simulation]]
 
+### Workshops
 
+* 2014-11-17: [[An Open Source Software Suite for Air and Ocean|Workshops/Workshop-2014-11-17.pdf]]
 
 ## Resources for Developers
 
