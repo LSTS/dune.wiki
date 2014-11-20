@@ -2,10 +2,6 @@ First download the ardupilot source code from diydrones:
 
 	$ git clone git://github.com/diydrones/ardupilot.git
 
-or our fork:
-
-	$ git clone git://github.com/LSTS/ardupilot.git
-
 then go into the ArduPlane dir:
 
 	$ cd ardupilot/ArduPlane
@@ -14,7 +10,7 @@ and configure compilation:
 
 	$ make configure
 
-then you can compile (requires awk: apt-get install gawk): if that does not work try sudo apt-get install gawk
+then you can compile (requires awk: sudo apt-get install gawk):
 
 	$ make sitl
 
@@ -83,7 +79,7 @@ Wait for the output from jsbsim to stabilize.
 
 ### JSBSim not found
 
-Create a symbolic link in usr/local/bin:
+Create a symbolic link in /usr/local/bin:
 
 	$ sudo ln -s /path/to/jsbsim/src/JSBSim JSBSim
 
