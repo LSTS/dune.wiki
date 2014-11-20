@@ -1,3 +1,5 @@
+# Ardupilot
+
 First download the ardupilot source code from diydrones:
 
 	$ git clone git://github.com/diydrones/ardupilot.git
@@ -26,12 +28,6 @@ Now, to run the simulated ArduPilot, enter the ArduPlane.build directory you jus
 This will start the guidance and mission simulation, but not the dynamics, for that you will need JSBSim.
 It should say that is waiting for a TCP connection on port 5760.
 
-# Mavlink
-
-Download source:
-
-	$ git clone git://github.com/tridge/mavlink.git
-
 # JSBSim
 
 Start by downloading the source code:
@@ -58,9 +54,13 @@ Then:
 
 	$ ./autogen.sh --enable-libraries
 
-And finally:
+Then:
 
 	$ sudo make install
+
+And finally create a symbolic link:
+
+	$ sudo ln -s /path/to/jsbsim/src/JSBSim /usr/local/bin/JSBSim
 
 To start the simulation go to the jsbsim folder inside ardupilot code directory:
 
@@ -75,20 +75,6 @@ The height you input is considered the ground height, and the UAV always starts 
 
 Wait for the output from jsbsim to stabilize.
 
-## Common errors:
-
-### JSBSim not found
-
-Create a symbolic link in /usr/local/bin:
-
-	$ sudo ln -s /path/to/jsbsim/src/JSBSim JSBSim
-
-### module fgFDM not found
-
-Your mavlink folder is not on the same location as your ardupilot folder. Either move your mavlink folder so that they are, or create a symbolic link there.
-
-	$ ln -s /path/to/mavlink mavlink
-
 # ArduPilot Mission Planner
 
 Download the latest Mission Planner from: https://code.google.com/p/ardupilot-mega/downloads/ and unzip.
@@ -108,6 +94,17 @@ Loiter after it
 Change the ArduPilot to Auto on the main view.
 This should get the plane in the air.
 If you crash it, restart the JSBSim and Arduplane simulations.
+
+# MAVProxy
+
+An alternative to AP Mission Planner is MAVProxy, a command line GCS.
+It is much lighter on CPU and memory usage, so it might be a good idea to use it instead.
+Read about it here: http://tridge.github.io/MAVProxy/
+
+# Ardupilot parameters
+
+In order to have a working simulator, Ardupilot's tuning parameters must match the simulated model.
+You can find those parameters in ardupilot/Tools/autotest/ArduPlane.parm, load these parameters using Mission Planner or MAVProxy.
 
 # DUNE
 
