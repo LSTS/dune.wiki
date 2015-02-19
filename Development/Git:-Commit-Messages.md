@@ -45,17 +45,6 @@ Tasks
   Velocity Sensors.
   * Power/PCTLv2: Ignore broadcast PowerChannelControl to main channel.
 
-Multiple Tasks
---------------
-
-- If the same exact change is applied to multiple files (e.g: more than 5 Tasks),
-  then all modifications can be committed at once. The commit message shall be of
-  the form *[MESSAGE]*.
-
-  Examples:
-
-  * Filter EstimatedState messages by source system.
-
 Programs and Scripts
 --------------------
 
@@ -90,3 +79,17 @@ Configurations
 
   * Config: lauv-noptilus-2: Using more explicit power channel name.
   * Config: development/ardupilot-testbed: Moving development systems to appropriate directory.
+
+Multiple Tasks
+--------------
+
+- If the same exact change is applied to multiple files (e.g: more than 5 Tasks),
+  then all modifications can be committed at once. The commit message shall be of
+  the form *[SECTION]: [MESSAGE]* while respecting previous commit message rules.
+  [SECTION] shall be omitted if the modification applies to several locations in DUNE.
+
+  Examples:
+
+  * Filter EstimatedState messages by source system.
+  * Config: Updated all AUV systems to new Power controller.
+  * DUNE/Navigation: Updated GpsFix message.
