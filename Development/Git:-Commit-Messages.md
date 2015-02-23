@@ -32,6 +32,8 @@ DUNE Core
 
 - If the module changed is DUNE/IMC, and it uses a new IMC.xml, that file may also be included in the same commit.
 
+- Changes to the DUNE/Config.hpp.in file shall be described by "DUNE/Config.hpp.in".
+
 Tasks
 -----
 
