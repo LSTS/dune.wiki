@@ -93,3 +93,26 @@ Multiple Tasks
   * Filter EstimatedState messages by source system.
   * Config: Updated all AUV systems to new Power controller.
   * DUNE/Navigation: Updated GpsFix message.
+
+Merge Commits
+-------------
+
+- Merging one branch to the master branch must follow specific procedures. An issue must first be opened in Redmine or GitHub, specifying the [ISSUE_TYPE] in question: task, feature, bug fix etc. Once the branch is ready to be merged, there should be a reviewer assigned, which may or may not be the same person authoring the merge commit. 
+- The commit message that follows the automatically generated text from git ("Merge branch 'feature/foo'") must have the form: *[ISSUE_TYPE]: [MESSAGE]*.
+- Then state the author and reviewer:
+  * Authored by: [AUTHOR]
+  * Reviewed by: [REVIEWER]
+- Then properly identify the issue opened in Redmine or GitHub (respectively):
+  * This commit fixes #[ISSUE_NUMBER]
+  * Bug Fix GitHub #[ISSUE_NUMBER]
+
+Example:
+    
+    Merge branch 'feature/oceaneco'
+
+    Feature: Added support for OceanEco hardware (LAUVs and Mantas).
+    
+    Authored By: Ricardo Martins
+    Reviewed By: Pedro Calado
+    
+    This commit fixes #3124.
