@@ -18,19 +18,14 @@ DUNE Core
 ---------
 
 - Changes to files and folders residing in the *src/DUNE* folder shall
-  have a commit message of the form *[SUBMODULE]: [MESSAGE].*, where
-  *[SUBMODULE]* is the path to the submodule in question, with a maximum
-  depth of two folders. The message shall describe which part of the
-  submodule was changed.
+  have a commit message of the form *[PATH]: [MESSAGE].*, where
+  *[PATH]* is the path to the file in question omitting the extension and starting with DUNE/.
 
   Examples:
 
-  * DUNE: Added new NotImplemented exception.
-  * DUNE/Network: Use 'this' object instead of native handle in TCPSocket
-  class.
-  * DUNE/Math: Removed seldom used Vector class.
-
-- If the module changed is DUNE/IMC, and it uses a new IMC.xml, that file may also be included in the same commit.
+  * DUNE/Exceptions: Added new NotImplemented exception.
+  * DUNE/Network/TCPSocket: Use 'this' object instead of native handle.
+  * DUNE/Math/Vector: Removed seldom used Vector class.
 
 Tasks
 -----
