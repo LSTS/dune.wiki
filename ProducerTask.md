@@ -10,13 +10,14 @@ This will create TempProd task that produces temperature value. This value is di
     void
     onMain(void)
     {
-      IMC::Temperature msg; // use temperature message from IMC 
-	  msg.value = 20;     // Initialize the temperature value.
+      IMC::Temperature msg;   // use temperature message from IMC 
+      msg.value = 20;         // Initialize the temperature value.
+
       while (!stopping())
       {
-	msg.value += 1;    // increment the value just to see the output	
-        dispatch(msg);                // Dispatch the value to the message bus
-        Delay::wait(1.0);             // Wait doing nothing.
+        msg.value += 1;      // increment the value just to see the output	
+        dispatch(msg);       // Dispatch the value to the message bus
+        Delay::wait(1.0);    // Wait doing nothing.
       }
     }
 
