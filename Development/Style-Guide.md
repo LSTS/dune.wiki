@@ -88,7 +88,7 @@ mandatory.
 
 Header files should be self-sufficient. Moreover ensure that each
 header file is compilable standalone, by having it include any headers
-its contents depend upon. Use the script programs/scripts/ckheaders.sh
+its contents depend upon. Use the script programs/scripts/dune-maintainer-checks.py
 to check if the headers available in the repository have this
 property.
 
