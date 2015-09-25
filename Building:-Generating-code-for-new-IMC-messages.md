@@ -1,7 +1,4 @@
-### DEPRECATED
-
-After you have edited the IMC.xml file in the [IMC repository](https://github.com/LSTS/imc) copy it to etc/xml/IMC.xml.
-
+Clone the IMC repository inside the DUNE build directory. Change the branch to the one intended. The imc folder must be named "IMC".
 Then, in the build directory run:
 
 ```sh
