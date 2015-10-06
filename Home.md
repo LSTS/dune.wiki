@@ -10,7 +10,7 @@ different CPU architectures and operating systems.
 
 ## Documentation
 
-* Check out more information about DUNE in [lsts.pt](http://lsts.pt/software/dune)
+* Check out more information about DUNE in [lsts.pt](http://lsts.pt/toolchain/dune)
 * Documentation available [here](http://lsts.pt/docs).
 
 ## Tutorials
