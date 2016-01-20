@@ -70,7 +70,7 @@ Alternatively, the output might look like:
 [2013/06/18 06:38:48] - MSG [Transports.Cache] >> starting
 [2013/06/18 06:38:48] - MSG [Transports.HTTP] >> starting
 [2013/06/18 06:38:48] - MSG [Transports.LogBook] >> starting
-[2013/06/18 06:38:48] - MSG [Transports.HTTP] >> creating server on port 8080
+[2013/06/18 06:38:48] - MSG [Transports.HTTP] >> listening on 0.0.0.0:8080
 [2013/06/18 06:38:48] - MSG [Transports.Logging] >> starting
 [2013/06/18 06:38:48] - MSG [Tutorials.TempProd] >> starting
 [2013/06/18 06:38:48] - MSG [Transports.Logging] >> log started '20130618/063848_idle'
