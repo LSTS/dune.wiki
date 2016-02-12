@@ -75,6 +75,17 @@ Configurations
   * Config: lauv-noptilus-2: Using more explicit power channel name.
   * Config: development/ardupilot-testbed: Moving development systems to appropriate directory.
 
+Documentation Files
+-------------------
+
+- Changes to files residing in the *doc* folder shall have
+a commit message of the form *Documentation: [MESSAGE].*.
+
+  Examples:
+
+  * Documentation: Modified Doxygen configuration files.
+  * Documentation: Updated emacs code style.
+ 
 Multiple Tasks
 --------------
 
