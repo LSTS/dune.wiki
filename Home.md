@@ -44,8 +44,6 @@ different CPU architectures and operating systems.
 
 ## For developers
 
-### Building
-
 ### Program with DUNE
 
 1. [[How to create tasks|Example1]]
