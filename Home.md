@@ -29,7 +29,7 @@ different CPU architectures and operating systems.
 
 ### Basics
 
-1. [[Run a simulation with DUNE:Simulate]]
+1. [[Run a simulation with DUNE|Simulate a system]]
 
 ### Advanced
 
@@ -37,28 +37,27 @@ different CPU architectures and operating systems.
 1. [[Advanced: Replay a Log file back to DUNE|Replay a Log file back to DUNE]]
 1. [[Advanced: Working with IMC - how to modify/add messages|Working with IMC]]
 
-### Examples
-
-1. [[Example: Interact with MatLab|Dune-Matlab-Interaction]]
-1. [[Example: Control LEDs with GPIO on BeagleBone Black|Control-LED-switching-using-GPIO-on-BeagleBone-Black-(BBB)]]
-1. [[Example: Running a UAV simulation with ArduPilot|Running a UAV simulation with ArduPilot]]
-
 ### Workshops
 
 * 2014-11-17: [[An Open Source Software Suite for Air and Ocean|Workshops/Workshop-2014-11-17.pdf]]
+
 
 ## For developers
 
 ### Building
 
-1. [[Building: Generating code for new IMC messages]]
-1. [[Building: Checking for external Library|Checking system for external library]]
+### Program with DUNE
 
-### Basics
+1. [[How to create tasks|Example1]]
+1. [[Task Interactions|Task-Interactions]]
+1. [[Entities|Entities]]
+1. [[Checking for external Library|Checking system for external library]]
 
-1. [[Basics: How to create tasks|Example1]]
-1. [[Basics: Task Interactions|Task-Interactions]]
-1. [[Basics: Entities|Entities]]
+### Examples
+
+1. [[Example: Interact with MatLab|Dune-Matlab-Interaction]]
+1. [[Example: Control LEDs with GPIO on BeagleBone Black|Control-LED-switching-using-GPIO-on-BeagleBone-Black-(BBB)]]
+1. [[Example: Running a UAV simulation with ArduPilot|Running a UAV simulation with ArduPilot]]
 
 ### Resources
 
