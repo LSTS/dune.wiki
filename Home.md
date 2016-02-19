@@ -26,14 +26,10 @@ different CPU architectures and operating systems.
 1. [[Building: Eclipse]]
 1. [[Building: Qt Creator]]
 1. [[Building: Microsoft Visual Studio]]
-1. [[Building: Generating code for new IMC messages]]
-1. [[Building: Checking for external Library|Checking system for external library]]
 
-### Learn the Basics
+### Basics
 
-1. [[Learn the Basics: How to create tasks|Example1]]
-1. [[Learn the Basics: Task Interactions|Task-Interactions]]
-1. [[Learn the Basics: Entities|Entities]]
+1. [[Run a simulation with DUNE:Simulate]]
 
 ### Advanced
 
@@ -51,7 +47,20 @@ different CPU architectures and operating systems.
 
 * 2014-11-17: [[An Open Source Software Suite for Air and Ocean|Workshops/Workshop-2014-11-17.pdf]]
 
-## Resources for Developers
+## For developers
+
+### Building
+
+1. [[Building: Generating code for new IMC messages]]
+1. [[Building: Checking for external Library|Checking system for external library]]
+
+### Basics
+
+1. [[Basics: How to create tasks|Example1]]
+1. [[Basics: Task Interactions|Task-Interactions]]
+1. [[Basics: Entities|Entities]]
+
+### Resources
 
 * [[Mailing List and Websites]]
 * [[Git: Introduction]]
