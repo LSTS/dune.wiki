@@ -1,4 +1,4 @@
-The LEDs on the BBB are on GPIOs 53,54,55,56 pin numbers. To access the GPIO pins, we will use the GPIO class in Dune. The definition of the GPIOs can be looked in DH>src/DUNE/Hardware/Dune.hpp. We will use the following steps to control LEDs.
+The LEDs on the BBB are on GPIOs 53,54,55,56 pin numbers. To access the GPIO pins, we will use the GPIO class in Dune. The definition of the GPIOs is available in src/DUNE/Hardware/GPIO.{hpp,cpp}. We will use the following steps to control LEDs.
 
 * Create a new task, say "GpioLed". Insert in a folder name "Tutorials". Make sure there's an empty "Task.cmake" besides (so that cmake finds this task), and once task is created, make sure this new task is being build. If not,
 you can call "make rebuild_cache" to verify all tasks again.
