@@ -11,7 +11,7 @@ The LEDs on the BBB are on GPIOs 53,54,55,56 pin numbers. To access the GPIO pin
 ```c++
 struct Task: public DUNE::Tasks::Task
 {
-  GPIO* m_gpio;
+  Hardware::GPIO* m_gpio;
 
   //! Constructor.
   Task(const std::string& name, Tasks::Context& ctx):
@@ -46,16 +46,16 @@ In the Task constructor the m_gpio is initialised with NULL.
 
 4. Using a GPIO is a resource and we need to acquire the resource before using it. 
 The task manager, before launching the main method on all tasks, calls a few initialization methods
-first (please read the tutorial on the main wiki page). For this instance,onResourceAcquisition() is
+first (please read the tutorial on the main wiki page). For this instance, onResourceAcquisition() is
 usually called to acquire resources (allocate pointers and so on)
 
 ```c++
 void
 onResourceAcquisition(void)
 {
-  m_out = new GPIO(53);
-  m_out->setDirection(GPIO::GPIO_DIR_OUTPUT);
-  m_out->setValue(0);
+  m_gpio = new Hardware::GPIO(53);
+  m_gpio->setDirection(Hardware::GPIO::GPIO_DIR_OUTPUT);
+  m_gpio->setValue(0);
 }
 ```
 
@@ -75,14 +75,21 @@ The Memory class is a dune utility which is used to clear pointers and reset the
 7. We have now written all the necessary code to acquire the GPIO and release it upon exit. Now, we will manipulate in the main loop to set the value as 1 (turn on), wait for 1 second and then set the value to 0 (turn off). The code is given below.
 
 ```c++
- void
+void
 onMain(void)
 {
   while (!stopping())
   {
-    m_out->setValue(1);
+    // Task method that will allow IMC messages to consumed by this task.
+    consumeMessages()
+
+    // protection to avoid dereferencing a NULL pointer
+    if (m_gpio == NULL)
+      return;
+
+    m_gpio->setValue(1);
     Delay::wait(1.0);
-    m_out->setValue(0);
+    m_gpio->setValue(0);
     Delay::wait(1.0);
   }
 }
