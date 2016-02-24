@@ -10,7 +10,7 @@ How to create task is describe in [Example 1](https://github.com/LSTS/dune/wiki/
 #include <DUNE/Hardware/GPIO.hpp>
 ```
 
-* The GPIOs have two entities - (1) the direction, either input or output and (2) the value. We will first declare an entity of GPIO class in side the TASK struct as
+* The GPIOs have two entities - (1) the direction, either input or output and (2) the value. We will first declare an entity of GPIO class inside Task struct as
 ```c++
 struct Task: public DUNE::Tasks::Task
 {
