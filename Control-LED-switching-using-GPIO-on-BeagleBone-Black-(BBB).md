@@ -34,9 +34,9 @@ struct Task: public DUNE::Tasks::Task
   {
     // Message pointer can be used if necessary. For this example the GPIO is ON/OFF.
     // This means we actually do not require to use the message. If, for instance,
-    // you wish to use the value to set a LED, or a array of LEDs, you can have a single
-    // uint8_t member variable, or an array, respectively, and then dereference the "value"
-    // field of msg if "name" is correct:
+    // you wish to use the value to set a LED, or a array of LEDs, you can have a
+    // single uint8_t task member variable, or an array, respectively, and then
+    // dereference the "value" field of msg if "name" is correct:
     //
     //   if (msg->name == <something>)
     //     m_value = msg->value;
