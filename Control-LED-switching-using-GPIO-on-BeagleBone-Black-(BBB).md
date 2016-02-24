@@ -44,7 +44,7 @@ struct Task: public DUNE::Tasks::Task
   }
 ```
 
-In the Task constructor the m_gpio is initialised with NULL.
+In the Task constructor the m_gpio is initialised with NULL. Moreover, when using IMC, always refer to IMC.xml in IMC repository to verify the contents of the message, or check toolchain documentation: [http://lsts.pt/docs/](lsts.pt/docs)
 
 * Using a GPIO is a resource and we need to acquire the resource before using it. 
 The task manager, before launching the main method on all tasks, calls a few initialization methods
@@ -101,7 +101,16 @@ onMain(void)
 ```c++
 [Require common/transports.ini]
 
-[Tutorials.GpioEx]
-Enabled = Always
-Entity Label = Gpio
+[Tutorials.GpioLed]
+Enabled      = Always
+Entity Label = GPIO
+```
+
+* Once it is running, verify the output to guarantee the task is being started. You should see a message like
+"[Tutorials.GpioLed] >> starting". You can check the state of the entities in Neptus, or in a web browser by
+checking DUNE's HTTP server - go to http://localhost:8080 (or <ip>:8080 if you're running in another host in the LAN)
+
+* GPIO should be with "BOOT" entity state. Try adding the following code once resources are acquired, compile again and re-run, and you should see now that the task is active. Please refer to IMC (file IMC.xml) to verify other possible states of IMC::EntityState.
+```c++
+  setEntityState(IMC::EntityState::ESTA_NORMAL, Status::CODE_ACTIVE);
 ```
