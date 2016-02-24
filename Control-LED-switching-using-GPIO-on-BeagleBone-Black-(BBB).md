@@ -1,13 +1,15 @@
 The LEDs on the BBB are on GPIOs 53,54,55,56 pin numbers. To access the GPIO pins, we will use the GPIO class in Dune. The definition of the GPIOs can be looked in DH>src/DUNE/Hardware/Dune.hpp. We will use the following steps to control LEDs.
 
-1. Create a new task, say GpioLed. How to create task is describe in [Example 1](https://github.com/LSTS/dune/wiki/Example1).
+* Create a new task, say "GpioLed". Insert in a folder name "Tutorials". Make sure there's an empty "Task.cmake" besides (so that cmake finds this task), and once task is created, make sure this new task is being build. If not,
+you can call "make rebuild_cache" to verify all tasks again.
+How to create task is describe in [Example 1](https://github.com/LSTS/dune/wiki/Example1).
 
-2. Include the header file
+* Include the header file
 ```c++ 
 #include <DUNE/Hardware/GPIO.hpp>
 ```
 
-3. The GPIOs have two entities - (1) the direction, either input or output and (2) the value. We will first declare an entity of GPIO class in side the TASK struct as
+* The GPIOs have two entities - (1) the direction, either input or output and (2) the value. We will first declare an entity of GPIO class in side the TASK struct as
 ```c++
 struct Task: public DUNE::Tasks::Task
 {
@@ -44,7 +46,7 @@ struct Task: public DUNE::Tasks::Task
 
 In the Task constructor the m_gpio is initialised with NULL.
 
-4. Using a GPIO is a resource and we need to acquire the resource before using it. 
+* Using a GPIO is a resource and we need to acquire the resource before using it. 
 The task manager, before launching the main method on all tasks, calls a few initialization methods
 first (please read the tutorial on the main wiki page). For this instance, onResourceAcquisition() is
 usually called to acquire resources (allocate pointers and so on)
@@ -61,7 +63,7 @@ onResourceAcquisition(void)
 
 The new GPIO(53) will open the GPIO pin 53 and set to direction as output direction with value 1. The LED will take a boolean value. Therefore, we set the value as 0 which represents the off-state of the LED. When the value is 1, then the LED is on.
 
-6. Then we must clear the contents on m_gpio once DUNE instance stops. The method onResourceRelease is called when DUNE's task manager stops all tasks.
+* Then we must clear the contents on m_gpio once DUNE instance stops. The method onResourceRelease is called when DUNE's task manager stops all tasks.
 
 ```c++
 void
@@ -72,7 +74,7 @@ onResourceRelease(void)
 ```
 The Memory class is a dune utility which is used to clear pointers and reset them to NULL (m_gpio in this example).
 
-7. We have now written all the necessary code to acquire the GPIO and release it upon exit. Now, we will manipulate in the main loop to set the value as 1 (turn on), wait for 1 second and then set the value to 0 (turn off). The code is given below.
+* We have now written all the necessary code to acquire the GPIO and release it upon exit. Now, we will manipulate in the main loop to set the value as 1 (turn on), wait for 1 second and then set the value to 0 (turn off). The code is given below.
 
 ```c++
 void
@@ -95,9 +97,9 @@ onMain(void)
 }
 ```
 
-8. The Task is now ready and you can compile it. To run this task we will now create a configuration file gpoiex.ini as
+* The Task is now ready and you can compile it. To run this task we will now create a configuration file gpoiex.ini in etc/ folder. Make sure all configuration files included/required are with correct path:
 ```c++
-[Include ../../common/transports.ini]
+[Require common/transports.ini]
 
 [Tutorials.GpioEx]
 Enabled = Always
