@@ -1,7 +1,8 @@
 The LEDs on the BBB are on GPIOs 53,54,55,56 pin numbers. To access the GPIO pins, we will use the GPIO class in Dune. The definition of the GPIOs is available in src/DUNE/Hardware/GPIO.{hpp,cpp}. We will use the following steps to control LEDs.
 
-* Create a new task, say "GpioLed". Insert in a folder name "Tutorials". Make sure there's an empty "Task.cmake" besides (so that cmake finds this task), and once task is created, make sure this new task is being build. If not,
-you can call "make rebuild_cache" to verify all tasks again.
+* Create a new task, say "GpioLed". Insert "GpioLed" in a folder with a name like "Tutorials". Make sure there's an empty "Task.cmake" besides (so that cmake finds this task). By now, you should have the following namespace:
+  - src/Tutorials/GpioLed/Task.{cpp, cmake}
+
 How to create task is describe in [Example 1](https://github.com/LSTS/dune/wiki/Example1).
 
 * Include the header file
@@ -97,13 +98,20 @@ onMain(void)
 }
 ```
 
-* The Task is now ready and you can compile it. To run this task we will now create a configuration file gpoiex.ini in etc/ folder. Make sure all configuration files included/required are with correct path:
+* To run this task we will now create a configuration file **gpioled.ini** in etc/ folder. Make sure all configuration files included/required are with correct path:
 ```c++
 [Require common/transports.ini]
 
 [Tutorials.GpioLed]
 Enabled      = Always
 Entity Label = GPIO
+```
+
+* The Task is now ready and you can compile it. Verify is task is being built. If not,  call "make rebuild_cache" and re-build.
+
+* In DUNE build folder, run
+```c++
+  ./dune -c gpioled -p Simulation
 ```
 
 * Once it is running, verify the output to guarantee the task is being started. You should see a message like
