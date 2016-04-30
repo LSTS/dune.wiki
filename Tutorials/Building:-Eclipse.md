@@ -16,7 +16,7 @@ cd $HOME/dune/build
 
 3. Run CMake to generate GNU Makefiles.
 ```sh
-cmake -G "Eclipse CDT4 – Unix Makefiles" ../dune
+cmake -G "Eclipse CDT4 - Unix Makefiles" ../dune
 ```
 
 4. Start Eclipse IDE and import "An existing project into workspace", selecting the folder $HOME/dune/build.
