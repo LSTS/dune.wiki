@@ -49,7 +49,7 @@ Entity Label = Logger
 Transports = Temperature
 
 ````
-The first line ``[Include ..]`` includes the transports.ini file into the current file. ``[Tutorials.TempProd]`` directs the task towards the _TempProd_ directory to start an instance of that task. ``Enabled = Always`` tells that the task is always enabled, i.e., tells DUNE to use that task. Entity ``Label = Producer`` informs that this particular instance of the task _TempProd_ is named _Producer_. For the entity label there is no need to provide handling code inside the Task.cpp file. Rather dune takes care of the entity label.
+The first line ``[Include ..]`` includes the transports.ini file into the current file. ``[Tutorials.TempProd]`` directs the task towards the _TempProd_ directory to start an instance of that task. ``Enabled = Always`` tells that the task is always enabled, i.e., tells DUNE to use that task. ``Entity Label = Producer`` informs that this particular instance of the task _TempProd_ is named _Producer_. For the entity label there is no need to provide handling code inside the Task.cpp file. Rather dune takes care of the entity label.
 The entity label is important for debugging, to get meaningful logs, and in the case where we want to have two instances of the task running simultaneously.
 
 Then run the command
