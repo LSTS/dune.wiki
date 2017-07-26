@@ -16,13 +16,13 @@ Task(const std::string& name, Tasks::Context& ctx):
 ```
 
 Then create a consumer method before the main loop. The following is the consumer method
-
-     void
-      consume(const IMC::Temperature* msg)
-      {
-        inf("temperature is %f", msg->value);
-      }
-
+```c++
+void
+consume(const IMC::Temperature* msg)
+{
+  inf("temperature is %f", msg->value);
+}
+```
 
 ## Compiling the consumer task
 In order to compile the consumer task, follow the instructions of the producer task.  
