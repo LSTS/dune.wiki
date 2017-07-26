@@ -23,6 +23,7 @@ consume(const IMC::Temperature* msg)
   inf("temperature is %f", msg->value);
 }
 ```
+(The function `inf` prints *inf*ormation to the console.)
 
 ## Compiling the consumer task
 In order to compile the consumer task, follow the instructions of the producer task.  
