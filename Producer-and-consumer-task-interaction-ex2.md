@@ -6,12 +6,14 @@ Create prodcon.ini file in DH>/etc/development/Tutorials folder. In this folder 
 [Tutorials.TempProd/P1]
 Enabled = Always
 Entity Label = Producer1
-Temperature = 37
+Mean value = 37
+Standard deviation = 0.5
 
 [Tutorials.TempProd/P2]
 Enabled = Always
 Entity Label = Producer2
-Temperature = 45
+Mean value = 45
+Standard deviation = 0.1
 
 [Tutorials.TempCons]
 Enabled = Always
