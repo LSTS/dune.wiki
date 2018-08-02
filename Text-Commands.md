@@ -31,6 +31,18 @@ Order execution of a plan **ignoring any errors**. This command is very similar 
 Example:
  *  ```force plan1```, to which the vehicle should reply ```Started execution of plan1 ignoring errors.```.
 
+## DIVE
+Order the vehicle to dive at its current position (using a Loiter maneuver). It takes no arguments. By default, this will make the vehicle dive at 5 meters of depth.
+
+## SURFACE
+Order the vehicle to surface at its current position (using a StationKeeping maneuver). It takes no arguments.
+
+## FORCE_SURFACE
+Order the vehicle to surface at its current position (using a Loiter maneuver). As oposed to _SURFACE_ command, this will make the vehicle come to the surface even if its not positively buoyant.
+
+## DISLODGE
+Order the vehicle to run the _dislodge_ behavior, consisting of reversing the direction of the propeller multiple times until it starts rising back to the surface.
+
 ## GO
 Order the vehicle to go to a given waypoint (using a Goto maneuver). Arguments are in the form ```lat=<latitude>;lon=<longitude>;speed=<speed>;depth=<depth>``` or, alternatively, the location can also be given by name.
 
@@ -51,3 +63,5 @@ Examples:
  * ```sk loc=manta-11```: Go and stay at last known position of the system named _manta-11_ travelling at the surface and using default speed. The position is determined from received _Announce_ messages.
  * ```sk loc=benthos2```: Go and stay at the position of the beacon named _benthos2_, as found in the current LBL configuration (last received _LblConfig_).
 
+## HELP
+Sends the user a link to this page.
