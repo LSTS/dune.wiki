@@ -1,7 +1,7 @@
 # Introduction
 The **Autonomy.TextActions** DUNE task supports processing of text commands that can be received over SMS, Iridium or any other compatible transport.
 
-The vehicle will _try_ to reply to all command received with a response. However if it dives as a consequence of the command or if GSM fails, the response might not be delivered to the user.
+The vehicle will always _try_ to reply to commands with a response (for a default time of 60 seconds). However if the vehicle dives or if for some other reason GSM fails, the response might not be delivered to the user.
 
 ## ABORT
 This command aborts the execution of any ongoing plan. It received no arguments.
@@ -23,4 +23,23 @@ Retrieve a simple vehicle diagnostic. It receives no arguments and responses can
 Order execution of a plan already in the Plan Database of the vehicle. It receives, as its sole argument the name of the plan to be executed.
 
 Example:
- *  ```start plan1```, to which the vehicle should reply ```Started execution of plan1```.
+ *  ```start plan1```, to which the vehicle should reply ```Started execution of plan1.```.
+
+## FORCE
+Order execution of a plan **ignoring any errors**. This command is very similar to _START_ but, in this case the vehicle will try to execute no matter what.
+
+Example:
+ *  ```force plan1```, to which the vehicle should reply ```Started execution of plan1 ignoring errors.```.
+
+## GO
+Order the vehicle to go to a given waypoint (using a Goto maneuver). Arguments are in the form ```lat=<latitude>;lon=<longitude>;speed=<speed>;depth=<depth>```.
+
+Examples:
+ *  ```go lat=41.34223;lon=-8.2343;speed=1.0;depth=0```: Go to coordinates [lat,lon], expressed in decimal degrees, travelling at 1.0 m/s and at the surface.
+ * ```go lat=41.34223;lon=-8.2343```: Go to coordinates [lat,lon], expressed in decimal degrees, at surface and using default speed.
+ * ```go lat=41.34223;lon=-8.2343;depth=2.0```: Go to coordinates [lat,lon], expressed in decimal degrees, at 2.0 meters depth and using default speed.
+ * ```go loc=manta-11```: Go to last known position of the system named manta-11 travelling at the surface and using default speed. The position is determined from received _Announce_ messages.
+ * 
+
+
+ 
