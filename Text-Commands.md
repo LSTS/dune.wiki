@@ -38,8 +38,5 @@ Examples:
  *  ```go lat=41.34223;lon=-8.2343;speed=1.0;depth=0```: Go to coordinates [lat,lon], expressed in decimal degrees, travelling at 1.0 m/s and at the surface.
  * ```go lat=41.34223;lon=-8.2343```: Go to coordinates [lat,lon], expressed in decimal degrees, at surface and using default speed.
  * ```go lat=41.34223;lon=-8.2343;depth=2.0```: Go to coordinates [lat,lon], expressed in decimal degrees, at 2.0 meters depth and using default speed.
- * ```go loc=manta-11```: Go to last known position of the system named manta-11 travelling at the surface and using default speed. The position is determined from received _Announce_ messages.
- * 
-
-
- 
+ * ```go loc=manta-11```: Go to last known position of the system named _manta-11_ travelling at the surface and using default speed. The position is determined from received _Announce_ messages.
+ * ```go loc=benthos2```: Go to the position of the beacon named _benthos2_, as found in the current LBL configuration (last received _LblConfig_).
