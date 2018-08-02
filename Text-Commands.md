@@ -32,7 +32,7 @@ Example:
  *  ```force plan1```, to which the vehicle should reply ```Started execution of plan1 ignoring errors.```.
 
 ## GO
-Order the vehicle to go to a given waypoint (using a Goto maneuver). Arguments are in the form ```lat=<latitude>;lon=<longitude>;speed=<speed>;depth=<depth>```.
+Order the vehicle to go to a given waypoint (using a Goto maneuver). Arguments are in the form ```lat=<latitude>;lon=<longitude>;speed=<speed>;depth=<depth>``` or, alternatively, the location can also be given by name.
 
 Examples:
  *  ```go lat=41.34223;lon=-8.2343;speed=1.0;depth=0```: Go to coordinates [lat,lon], expressed in decimal degrees, travelling at 1.0 m/s and at the surface.
@@ -40,3 +40,14 @@ Examples:
  * ```go lat=41.34223;lon=-8.2343;depth=2.0```: Go to coordinates [lat,lon], expressed in decimal degrees, at 2.0 meters depth and using default speed.
  * ```go loc=manta-11```: Go to last known position of the system named _manta-11_ travelling at the surface and using default speed. The position is determined from received _Announce_ messages.
  * ```go loc=benthos2```: Go to the position of the beacon named _benthos2_, as found in the current LBL configuration (last received _LblConfig_).
+
+## SK
+Order the vehicle to go to a given waypoint (using a StationKeeping maneuver). Arguments are in the form ```lat=<latitude>;lon=<longitude>;speed=<speed>;depth=<depth>``` or, alternatively, the location can also be given by name.
+
+Examples:
+ *  ```sk lat=41.34223;lon=-8.2343;speed=1.0;depth=0```: Go and stay at coordinates [lat,lon], expressed in decimal degrees, travelling at 1.0 m/s and at the surface.
+ * ```sk lat=41.34223;lon=-8.2343```: Go and stay at coordinates [lat,lon], expressed in decimal degrees, at surface and using default speed.
+ * ```sk lat=41.34223;lon=-8.2343;depth=2.0```: Go and stay at coordinates [lat,lon], expressed in decimal degrees, at 2.0 meters depth and using default speed.
+ * ```sk loc=manta-11```: Go and stay at last known position of the system named _manta-11_ travelling at the surface and using default speed. The position is determined from received _Announce_ messages.
+ * ```sk loc=benthos2```: Go and stay at the position of the beacon named _benthos2_, as found in the current LBL configuration (last received _LblConfig_).
+
