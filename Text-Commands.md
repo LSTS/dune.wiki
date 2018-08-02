@@ -1,6 +1,8 @@
 # Introduction
 The **Autonomy.TextActions** DUNE task supports processing of text commands that can be received over SMS, Iridium or any other compatible transport.
 
+The vehicle will _try_ to reply to all command received with a response. However if it dives as a consequence of the command or if GSM fails, the response might not be delivered to the user.
+
 ## ABORT
 This command aborts the execution of any ongoing plan. It received no arguments.
 
@@ -19,6 +21,6 @@ Retrieve a simple vehicle diagnostic. It receives no arguments and responses can
 
 ## START
 Order execution of a plan already in the Plan Database of the vehicle. It receives, as its sole argument the name of the plan to be executed.
+
 Example:
-   ```start plan1```, to which the vehicle will reply: 
-   ```Started execution of plan1```
+ *  ```start plan1```, to which the vehicle should reply ```Started execution of plan1```.
