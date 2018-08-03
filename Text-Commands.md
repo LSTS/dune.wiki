@@ -37,9 +37,6 @@ Order the vehicle to dive at its current position (using a Loiter maneuver). It 
 ## SURFACE
 Order the vehicle to surface at its current position (using a StationKeeping maneuver). It takes no arguments.
 
-## FORCE_SURFACE
-Order the vehicle to surface at its current position (using a Loiter maneuver). As oposed to _SURFACE_ command, this will make the vehicle come to the surface even if its not positively buoyant.
-
 ## DISLODGE
 Order the vehicle to run the _dislodge_ behavior, consisting of reversing the direction of the propeller multiple times until it starts rising back to the surface.
 
