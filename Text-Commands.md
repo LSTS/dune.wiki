@@ -60,5 +60,13 @@ Examples:
  * ```sk loc=manta-11```: Go and stay at last known position of the system named _manta-11_ travelling at the surface and using default speed. The position is determined from received _Announce_ messages.
  * ```sk loc=benthos2```: Go and stay at the position of the beacon named _benthos2_, as found in the current LBL configuration (last received _LblConfig_).
 
+## PHONE
+Changes the current emergency phone number to the sender of the text message, if no arguments are provided. If the command is followed by an argument, the same is set as the new emergency number instead. In case the number is provided it must be specified in the first argument of the command with no spaces between the digits.
+
+Examples:
+* ```phone```
+* ```phone +351919129123```
+* ```phone 00351919129123```
+
 ## HELP
 Sends the user a link to this page.
