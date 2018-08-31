@@ -68,5 +68,13 @@ Examples:
 * ```phone +351919129123```
 * ```phone 00351919129123```
 
+## REBOOT
+Reboot the system remotely. It can be used to reboot just DUNE, the main CPU or auxiliary CPU.
+
+Examples:
+* ```reboot```: Reboots the main CPU.
+* ```reboot aux```: Reboots the auxiliary CPU.
+* ```reboot dune```: Reboots DUNE without rebooting the CPU.
+
 ## HELP
 Sends the user a link to this page.
