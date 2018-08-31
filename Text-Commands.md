@@ -64,8 +64,8 @@ Examples:
 Changes the current emergency phone number to the sender of the text message, if no arguments are provided. If the command is followed by an argument, the same is set as the new emergency number instead. In case the number is provided it must be specified in the first argument of the command with no spaces between the digits.
 
 Examples:
-* ```phone```
-* ```phone +351919129123```
+* ```phone```: The emergency number will become the origin of this message.
+* ```phone +351919129123```: The emergency number becomes **+351919129123**.
 * ```phone 00351919129123```
 
 ## REBOOT
