@@ -31,6 +31,12 @@ Order execution of a plan **ignoring any errors**. This command is very similar 
 Example:
  *  ```force plan1```, to which the vehicle should reply ```Started execution of plan1 ignoring errors.```.
 
+## RESUME
+Order execution of a plan, starting from a specific maneuver id. It will generate a new plan that has the given maneuver id as the starting maneuver and then will proceed to execute it.
+
+Example:
+ * ```resume plan1 Goto2```, will create a new plan named **plan1-Goto2** that starts in maneuver **Goto2** and will execute the plan.
+ 
 ## DIVE
 Order the vehicle to dive at its current position (using a Loiter maneuver). It takes no arguments. By default, this will make the vehicle dive at 5 meters of depth.
 
