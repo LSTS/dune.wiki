@@ -52,3 +52,6 @@ patch or pull request to the
 
 After your commits are accepted, the DUNE maintainers will take care of
 updating all LSTS software to use those changes.
+
+
+`Note: If seems not to work, please check on your terminal if 'python' command exists. If not please install Python, or if is already installed as 'python2' or 'python3' commands, to fix this in Ubuntu install 'sudo apt install python-is-python3'` 
