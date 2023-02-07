@@ -48,7 +48,7 @@ Make sure you choose to add CMake to the system PATH or add it yourself. Using t
 
 * Python: used to (re)generate IMC source files.
 
-Linux: ``sudo apt-get install python``
+Linux: ``sudo apt-get install python3 python-is-python3 libxml2-utils``
 
 Windows: https://www.python.org/downloads/
 
