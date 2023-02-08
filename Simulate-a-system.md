@@ -17,7 +17,7 @@ Do not include the file extension of the .ini file.
 *V*ehicle *Sim*ulator (located in src/Simulators/VSIM) has an ODE that simulates the dynamics of AUVs, ROVs or ASV. 
 You can check default parameters in file etc/common/vsim-models.ini and override them if wanted.
 
-UAVs are simulated using task src/Simlators/UAV.
+UAVs are simulated using task src/Simulators/UAV.
 
 
 
