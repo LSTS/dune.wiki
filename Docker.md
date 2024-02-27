@@ -23,7 +23,7 @@ cd $HOME/dune/dune/docker
 docker run -i -a stdin -a stdout -v $HOME/dune/dune/:/dune/source -v $HOME/dune/build/:/dune/build -t dune
 ```
 
-Compile DUNE.
+4. Compile DUNE.
 
 ```sh
 cmake ../source
