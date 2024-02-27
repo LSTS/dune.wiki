@@ -4,27 +4,41 @@ To compile and test DUNE out-of-the-box a docker solution is provided.
 Get Docker and Docker Compose [here](https://docs.docker.com/engine/install/ubuntu/#install-using-the-convenience-script).
 
 ## Compiling
-Go into the docker directory inside the DUNE source.
+This tutorial assumes you have read the previous tutorial [[Obtaining the Source Code]].
 
-`cd DUNE_SRC/docker`
+1. Create a dedicated folder for DUNE's compiled binaries:
 
-Run container and enter shell.
+```sh
+mkdir $HOME/dune/build
+```
 
-`docker run -i -a stdin -a stdout -v DUNE_SRC:/dune/source -v DUNE_BUILD:/dune/build -t dune`
+2. Go into the docker directory inside the DUNE's source.
+
+```sh
+cd $HOME/dune/dune/docker
+```
+
+3. Run container and enter shell.
+```sh
+docker run -i -a stdin -a stdout -v $HOME/dune/dune/:/dune/source -v $HOME/dune/build/:/dune/build -t dune
+```
 
 Compile DUNE.
 
-`cmake ../source`
-
-`make -j$(nproc)`
+```sh
+cmake ../source
+make -j$(nproc)
+```
 
 ## Docker Compose
 If you have docker compose you simply run:
 
+```sh
     cd DUNE_SRC/docker
     docker compose run dune
     cmake ../source
     make -j$(nproc)
+```
 
 ## Running
 `./dune -c lauv-noptilus-1 -p Simulation`
