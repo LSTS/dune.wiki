@@ -31,14 +31,14 @@ make -j$(nproc)
 ```
 
 ## Docker Compose
-If you have docker compose you simply run:
+If you have docker compose:
 
 ```sh
-    cd DUNE_SRC/docker
-    docker compose run dune
-    cmake ../source
-    make -j$(nproc)
+cd $HOME/dune/dune/docker
+docker compose run dune
+cmake ../source
+make -j$(nproc)
 ```
 
 ## Running
-`./dune -c lauv-noptilus-1 -p Simulation`
+[[Running a simulation | Simulate a system]]
